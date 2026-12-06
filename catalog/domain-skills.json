@@ -1,0 +1,2196 @@
+{
+  "sourceRepo": "https://github.com/browser-use/browser-harness",
+  "sourcePath": "agent-workspace/domain-skills",
+  "sourceRef": "main@83bd7548823fd9fee65463014a79c35ff338ec3d",
+  "checkedAt": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "notes": "Generated from the upstream git tree. summaries are intentionally empty until each skill file is read. Do not invent descriptions. listOnWebsite is a first-pass filter only (excludes browser-use-cloud and entries whose files include checkout). API-first and posting/messaging flags still need a human pass.",
+  "counts": {
+    "hostDirectories": 195,
+    "markdownFiles": 210,
+    "listedOnWebsite": 188
+  },
+  "skills": [
+    {
+      "slug": "BOSS-zhipin",
+      "title": "BOSS 直聘",
+      "files": [
+        "chat.md",
+        "job-search.md",
+        "navigation.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/BOSS-zhipin",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "admin",
+      "title": "admin",
+      "files": [
+        "microsoft-365.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/admin",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "agentlist",
+      "title": "agentlist",
+      "files": [
+        "discovery.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/agentlist",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "alaska",
+      "title": "alaska",
+      "files": [
+        "checkout.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/alaska",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "checkout"
+      ]
+    },
+    {
+      "slug": "ap",
+      "title": "ap",
+      "files": [
+        "namecheap.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ap",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "apollo",
+      "title": "apollo",
+      "files": [
+        "search-and-lists.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/apollo",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "app",
+      "title": "app",
+      "files": [
+        "apollo.md",
+        "smartlead.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/app",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "archive-org",
+      "title": "Internet Archive",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/archive-org",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "art-institute-chicago",
+      "title": "art institute chicago",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/art-institute-chicago",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "articulate-rise",
+      "title": "articulate rise",
+      "files": [
+        "code-blocks.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/articulate-rise",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "arxiv",
+      "title": "arxiv",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/arxiv",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "arxiv-bulk",
+      "title": "arxiv bulk",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/arxiv-bulk",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "atlas",
+      "title": "atlas",
+      "files": [
+        "overview.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/atlas",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "aviationweather",
+      "title": "aviationweather",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/aviationweather",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "bank-of-canada",
+      "title": "bank of canada",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bank-of-canada",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "bbb",
+      "title": "bbb",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bbb",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "bible-api",
+      "title": "bible api",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bible-api",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "bigbang-hr",
+      "title": "bigbang hr",
+      "files": [
+        "checkout.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bigbang-hr",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "checkout"
+      ]
+    },
+    {
+      "slug": "bilbasen",
+      "title": "bilbasen",
+      "files": [
+        "search.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bilbasen",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "bilibili",
+      "title": "bilibili",
+      "files": [
+        "navigation.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bilibili",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "bluesky",
+      "title": "bluesky",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bluesky",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "booking",
+      "title": "booking",
+      "files": [
+        "frontier-checkout.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/booking",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "checkout"
+      ]
+    },
+    {
+      "slug": "booking-com",
+      "title": "Booking.com",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/booking-com",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "browser-use-cloud",
+      "title": "Browser Use Cloud",
+      "files": [
+        "cloud.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/browser-use-cloud",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "exclude"
+      ],
+      "otherFiles": [
+        "cleanup-zombies.py"
+      ]
+    },
+    {
+      "slug": "camara-deputados",
+      "title": "camara deputados",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/camara-deputados",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "capterra",
+      "title": "capterra",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/capterra",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "carbon-intensity",
+      "title": "carbon intensity",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/carbon-intensity",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "census-geocoder",
+      "title": "census geocoder",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/census-geocoder",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "centilebrain",
+      "title": "centilebrain",
+      "files": [
+        "generate-estimates.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/centilebrain",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "cisa-kev",
+      "title": "cisa kev",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/cisa-kev",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "cleveland-museum",
+      "title": "cleveland museum",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/cleveland-museum",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "clinicaltrials-gov",
+      "title": "clinicaltrials gov",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/clinicaltrials-gov",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "coingecko",
+      "title": "coingecko",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/coingecko",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "coinmarketcap",
+      "title": "coinmarketcap",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/coinmarketcap",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "costco",
+      "title": "costco",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/costco",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "cpsc-recalls",
+      "title": "cpsc recalls",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/cpsc-recalls",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "craigslist",
+      "title": "craigslist",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/craigslist",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "crates-io",
+      "title": "crates io",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/crates-io",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "crossref",
+      "title": "crossref",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/crossref",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "ctrip",
+      "title": "ctrip",
+      "files": [
+        "hotels.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ctrip",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "dashboard",
+      "title": "dashboard",
+      "files": [
+        "stripe.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/dashboard",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "data-gov-my",
+      "title": "data gov my",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/data-gov-my",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "data-gov-sg",
+      "title": "data gov sg",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/data-gov-sg",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "defillama",
+      "title": "defillama",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/defillama",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "dev-to",
+      "title": "DEV Community",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/dev-to",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "dexscreener",
+      "title": "dexscreener",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/dexscreener",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "digitraffic",
+      "title": "digitraffic",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/digitraffic",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "docker-hub",
+      "title": "docker hub",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/docker-hub",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "docs",
+      "title": "Google Docs",
+      "files": [
+        "google-sheets.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/docs",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "duckduckgo",
+      "title": "duckduckgo",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/duckduckgo",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "endoflife-date",
+      "title": "endoflife date",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/endoflife-date",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "energi-data-service",
+      "title": "energi data service",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/energi-data-service",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "entur",
+      "title": "entur",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/entur",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "epss",
+      "title": "epss",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/epss",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "european-parliament",
+      "title": "european parliament",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/european-parliament",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "eurostat",
+      "title": "eurostat",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/eurostat",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "eventbrite",
+      "title": "eventbrite",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/eventbrite",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "expedia",
+      "title": "expedia",
+      "files": [
+        "api.md",
+        "automation.md",
+        "flights-search.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/expedia",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "faa-nas-status",
+      "title": "faa nas status",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/faa-nas-status",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "fdic-bankfind",
+      "title": "fdic bankfind",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/fdic-bankfind",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "federal-register",
+      "title": "federal register",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/federal-register",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "feishu",
+      "title": "feishu",
+      "files": [
+        "docx-scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/feishu",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "finviz",
+      "title": "finviz",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/finviz",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "flighthub",
+      "title": "flighthub",
+      "files": [
+        "flights-search.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flighthub",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "flightradar24",
+      "title": "flightradar24",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flightradar24",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "flipkart",
+      "title": "flipkart",
+      "files": [
+        "shopping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flipkart",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "flyfrontier",
+      "title": "flyfrontier",
+      "files": [
+        "checkout.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flyfrontier",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "checkout"
+      ]
+    },
+    {
+      "slug": "fotmob",
+      "title": "fotmob",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/fotmob",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "framer",
+      "title": "framer",
+      "files": [
+        "editor.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/framer",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "frankfurter",
+      "title": "frankfurter",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/frankfurter",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "free-dictionary",
+      "title": "free dictionary",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/free-dictionary",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "frontier",
+      "title": "frontier",
+      "files": [
+        "checkout.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/frontier",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "checkout"
+      ]
+    },
+    {
+      "slug": "gbif",
+      "title": "gbif",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gbif",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "gemini",
+      "title": "gemini",
+      "files": [
+        "spark-skills.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gemini",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "geo-admin-ch",
+      "title": "geo admin ch",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/geo-admin-ch",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "geonet",
+      "title": "geonet",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/geonet",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "github",
+      "title": "github",
+      "files": [
+        "repo-actions.md",
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/github",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "gleif",
+      "title": "gleif",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gleif",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "gmail",
+      "title": "gmail",
+      "files": [
+        "compose.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gmail",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "goodreads",
+      "title": "goodreads",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/goodreads",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "google",
+      "title": "google",
+      "files": [
+        "flights-multi-city.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "google-maps",
+      "title": "google maps",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-maps",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "google-patents",
+      "title": "google patents",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-patents",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "google-play",
+      "title": "google play",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-play",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "google-sheets",
+      "title": "google sheets",
+      "files": [
+        "writing-cells.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-sheets",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "google-trends",
+      "title": "google trends",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-trends",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "grants-gov",
+      "title": "grants gov",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/grants-gov",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "hackernews",
+      "title": "hackernews",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/hackernews",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "home-depot",
+      "title": "home depot",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/home-depot",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "hubspot",
+      "title": "hubspot",
+      "files": [
+        "private-app-webhooks.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/hubspot",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "huggingface",
+      "title": "huggingface",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/huggingface",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "icd-10-cm",
+      "title": "icd 10 cm",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/icd-10-cm",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "iherb",
+      "title": "iherb",
+      "files": [
+        "product-labels.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/iherb",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "imdb",
+      "title": "imdb",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/imdb",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "itch-io",
+      "title": "itch io",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/itch-io",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "jetblue",
+      "title": "jetblue",
+      "files": [
+        "checkout.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/jetblue",
+      "summary": "",
+      "listOnWebsite": false,
+      "flags": [
+        "checkout"
+      ]
+    },
+    {
+      "slug": "kmb",
+      "title": "kmb",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/kmb",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "library-of-congress",
+      "title": "library of congress",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/library-of-congress",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "lichess",
+      "title": "lichess",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/lichess",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "loom",
+      "title": "loom",
+      "files": [
+        "folder-enumeration.md",
+        "read-recording.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/loom",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "lulu",
+      "title": "lulu",
+      "files": [
+        "account-currency.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/lulu",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "macrostrat",
+      "title": "macrostrat",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/macrostrat",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "manus",
+      "title": "manus",
+      "files": [
+        "tasks.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/manus",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "medlineplus",
+      "title": "medlineplus",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/medlineplus",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "mercari",
+      "title": "mercari",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/mercari",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "mermaid",
+      "title": "mermaid",
+      "files": [
+        "render.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/mermaid",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "met-museum",
+      "title": "met museum",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/met-museum",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "microsoft-365",
+      "title": "Microsoft 365",
+      "files": [
+        "domain-setup.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/microsoft-365",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "musicbrainz",
+      "title": "musicbrainz",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/musicbrainz",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "namecheap",
+      "title": "namecheap",
+      "files": [
+        "advanced-dns.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/namecheap",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "nasa",
+      "title": "nasa",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nasa",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "nhtsa",
+      "title": "nhtsa",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nhtsa",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "noaa",
+      "title": "noaa",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/noaa",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "noaa-space-weather",
+      "title": "noaa space weather",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/noaa-space-weather",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "nobel-prize",
+      "title": "nobel prize",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nobel-prize",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "npi-registry",
+      "title": "npi registry",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/npi-registry",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "nvd",
+      "title": "nvd",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nvd",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "nyc-open-data",
+      "title": "nyc open data",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nyc-open-data",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "ods",
+      "title": "ods",
+      "files": [
+        "fact-sheets.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ods",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "oecd",
+      "title": "oecd",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/oecd",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "open-library",
+      "title": "open library",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/open-library",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "open-trivia",
+      "title": "open trivia",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/open-trivia",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "openalex",
+      "title": "openalex",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openalex",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "openfda",
+      "title": "openfda",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openfda",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "openfema",
+      "title": "openfema",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openfema",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "openstreetmap",
+      "title": "openstreetmap",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openstreetmap",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "osv",
+      "title": "osv",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/osv",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "ourworldindata",
+      "title": "ourworldindata",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ourworldindata",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "outlook",
+      "title": "outlook",
+      "files": [
+        "webmail-compose.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/outlook",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "package-registries",
+      "title": "Package registries",
+      "files": [
+        "npm-pypi.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/package-registries",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "partsouq",
+      "title": "partsouq",
+      "files": [
+        "vin-lookup.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/partsouq",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "pegelonline",
+      "title": "pegelonline",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/pegelonline",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "perplexity",
+      "title": "perplexity",
+      "files": [
+        "computer.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/perplexity",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "pokeapi",
+      "title": "pokeapi",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/pokeapi",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "police-uk",
+      "title": "police uk",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/police-uk",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "polymarket",
+      "title": "polymarket",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/polymarket",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "poshmark",
+      "title": "poshmark",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/poshmark",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "producthunt",
+      "title": "producthunt",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/producthunt",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "pubmed",
+      "title": "pubmed",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/pubmed",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "qbo",
+      "title": "qbo",
+      "files": [
+        "report-export.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/qbo",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "reddit",
+      "title": "reddit",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/reddit",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "redfin",
+      "title": "redfin",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/redfin",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "rest-countries",
+      "title": "rest countries",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rest-countries",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "rightmove",
+      "title": "rightmove",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rightmove",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "rubygems",
+      "title": "rubygems",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rubygems",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "rxnorm",
+      "title": "rxnorm",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rxnorm",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "salesforce",
+      "title": "salesforce",
+      "files": [],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/salesforce",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": [],
+      "otherFiles": [
+        ".gitkeep"
+      ]
+    },
+    {
+      "slug": "scryfall",
+      "title": "scryfall",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/scryfall",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "sec-edgar",
+      "title": "SEC EDGAR",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/sec-edgar",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "shopify-admin",
+      "title": "Shopify Admin",
+      "files": [
+        "README.md",
+        "embedded-apps.md",
+        "forms-app.md",
+        "knowledge-base.md",
+        "polaris-inputs.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/shopify-admin",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "shopify-storefronts",
+      "title": "Shopify storefronts",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/shopify-storefronts",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "slack",
+      "title": "slack",
+      "files": [
+        "files.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/slack",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "sleeper",
+      "title": "sleeper",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/sleeper",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "smartlead",
+      "title": "smartlead",
+      "files": [
+        "mailbox-warmup.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/smartlead",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "smhi",
+      "title": "smhi",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/smhi",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "sofascore",
+      "title": "sofascore",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/sofascore",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "spreadshirt",
+      "title": "spreadshirt",
+      "files": [],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/spreadshirt",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": [],
+      "otherFiles": [
+        ".gitkeep"
+      ]
+    },
+    {
+      "slug": "statistics-denmark",
+      "title": "statistics denmark",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/statistics-denmark",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "statistics-norway",
+      "title": "statistics norway",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/statistics-norway",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "statistics-sweden",
+      "title": "statistics sweden",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/statistics-sweden",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "steam",
+      "title": "steam",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/steam",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "stripe",
+      "title": "stripe",
+      "files": [
+        "account-sandboxes.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/stripe",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "substack",
+      "title": "substack",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/substack",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "supabase",
+      "title": "supabase",
+      "files": [
+        "dashboard.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/supabase",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "swapi",
+      "title": "swapi",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/swapi",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "swiss-transport",
+      "title": "swiss transport",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/swiss-transport",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "tasksquad-ai",
+      "title": "Tasksquad AI",
+      "files": [
+        "agents.md",
+        "auth.md",
+        "tasks.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tasksquad-ai",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "tcgplayer",
+      "title": "tcgplayer",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tcgplayer",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "ted-tenders",
+      "title": "ted tenders",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ted-tenders",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "tfl",
+      "title": "tfl",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tfl",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "thetechgeeks",
+      "title": "thetechgeeks",
+      "files": [
+        "pricing.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/thetechgeeks",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "thorne",
+      "title": "thorne",
+      "files": [
+        "product-labels.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/thorne",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "ticketmaster",
+      "title": "ticketmaster",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ticketmaster",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "treasury-fiscal-data",
+      "title": "treasury fiscal data",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/treasury-fiscal-data",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "trello",
+      "title": "trello",
+      "files": [
+        "boards-and-lists.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/trello",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "trulia",
+      "title": "trulia",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/trulia",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "tvmaze",
+      "title": "tvmaze",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tvmaze",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "twitch",
+      "title": "twitch",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/twitch",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "uniprot",
+      "title": "uniprot",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/uniprot",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "upwork",
+      "title": "upwork",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/upwork",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "usgs-earthquake",
+      "title": "usgs earthquake",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/usgs-earthquake",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "usgs-elevation",
+      "title": "usgs elevation",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/usgs-elevation",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "vercel",
+      "title": "vercel",
+      "files": [
+        "archive-and-audit.md",
+        "observability.md",
+        "vercel.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/vercel",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "wayback-machine",
+      "title": "wayback machine",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wayback-machine",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "weather",
+      "title": "weather",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/weather",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "wehotel",
+      "title": "wehotel",
+      "files": [
+        "hotels.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wehotel",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "wellfound",
+      "title": "wellfound",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wellfound",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "weread",
+      "title": "weread",
+      "files": [
+        "read.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/weread",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "wikidata",
+      "title": "wikidata",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wikidata",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "wikipedia",
+      "title": "wikipedia",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wikipedia",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "world-bank",
+      "title": "world bank",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/world-bank",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "worms",
+      "title": "worms",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/worms",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "x",
+      "title": "X",
+      "files": [
+        "article-source-recovery.md",
+        "posting.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/x",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "xiaohongshu",
+      "title": "小红书",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/xiaohongshu",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    },
+    {
+      "slug": "youtube",
+      "title": "youtube",
+      "files": [
+        "playback.md",
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/youtube",
+      "summary": "",
+      "listOnWebsite": true,
+      "flags": []
+    }
+  ]
+}

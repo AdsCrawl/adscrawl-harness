@@ -1,0 +1,10 @@
+This repository is original AdsCrawl work.
+
+End users may install the separate open-source project browser-harness
+(MIT License, Copyright (c) 2026 Browser Use) as a local CDP client:
+
+    https://github.com/browser-use/browser-harness
+
+This repository does not vendor browser-harness source or its domain skills.
+It is not affiliated with, endorsed by, or an official product of Browser Use.
+Do not present it as a Browser Use Cloud integration.
