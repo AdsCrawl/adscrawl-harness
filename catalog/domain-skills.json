@@ -4,11 +4,11 @@
   "sourceRef": "main@83bd7548823fd9fee65463014a79c35ff338ec3d",
   "checkedAt": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "notes": "Generated from the upstream git tree. summaries are intentionally empty until each skill file is read. Do not invent descriptions. listOnWebsite is a first-pass filter only (excludes browser-use-cloud and entries whose files include checkout). API-first and posting/messaging flags still need a human pass.",
+  "notes": "Bilingual editorial summaries based on the pinned upstream guides. Metadata review is not live AdsCrawl compatibility testing. listedFiles scopes the advertised guide files; excluded flows remain upstream and are not recommended here. Prefer the API/HTTP path when the source recommends it.",
   "counts": {
     "hostDirectories": 195,
     "markdownFiles": 210,
-    "listedOnWebsite": 188
+    "listedOnWebsite": 183
   },
   "skills": [
     {
@@ -19,79 +19,134 @@
         "job-search.md",
         "navigation.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/BOSS-zhipin",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/BOSS-zhipin",
+      "summary": "Navigate job and company searches, read listing details and inspect authorized conversations.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "浏览职位和公司搜索，读取招聘详情及获授权账号的会话记录。",
+      "listedFiles": [
+        "job-search.md",
+        "navigation.md"
+      ]
     },
     {
       "slug": "admin",
-      "title": "admin",
+      "title": "Microsoft 365 Admin",
       "files": [
         "microsoft-365.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/admin",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/admin",
+      "summary": "Find the Microsoft 365 administration guide for custom-domain setup.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "查找 Microsoft 365 管理中心的自定义域名配置指南。",
+      "listedFiles": [
+        "microsoft-365.md"
+      ]
     },
     {
       "slug": "agentlist",
-      "title": "agentlist",
+      "title": "AgentList",
       "files": [
         "discovery.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/agentlist",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/agentlist",
+      "summary": "Discover public skills, agents, MCP servers and configuration listings through the directory API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "通过目录 API 查找公开的 Skill、Agent、MCP 服务和配置条目。",
+      "listedFiles": [
+        "discovery.md"
+      ]
     },
     {
       "slug": "alaska",
-      "title": "alaska",
+      "title": "Alaska Airlines",
       "files": [
         "checkout.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/alaska",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/alaska",
+      "summary": "Upstream checkout instructions; excluded from this catalog.",
       "listOnWebsite": false,
       "flags": [
         "checkout"
+      ],
+      "category": "travel",
+      "approach": "exclude",
+      "summaryZh": "上游结账操作指南，不列入本站目录。",
+      "listedFiles": [
+        "checkout.md"
       ]
     },
     {
       "slug": "ap",
-      "title": "ap",
+      "title": "Namecheap DNS",
       "files": [
         "namecheap.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ap",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/ap",
+      "summary": "Find the Namecheap Advanced DNS guide from its account-panel hostname.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "从 Namecheap 账号面板入口查找高级 DNS 配置指南。",
+      "listedFiles": [
+        "namecheap.md"
+      ]
     },
     {
       "slug": "apollo",
-      "title": "apollo",
+      "title": "Apollo",
       "files": [
         "search-and-lists.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/apollo",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/apollo",
+      "summary": "Navigate company and people searches, manage filters and distinguish saved searches from lists.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "浏览公司与联系人搜索、管理筛选条件，并区分已保存搜索和列表。",
+      "listedFiles": [
+        "search-and-lists.md"
+      ]
     },
     {
       "slug": "app",
-      "title": "app",
+      "title": "Apollo (app hostname)",
       "files": [
         "apollo.md",
         "smartlead.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/app",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/app",
+      "summary": "Locate the Apollo search guide from its application hostname.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "从应用域名入口查找 Apollo 搜索指南。",
+      "listedFiles": [
+        "apollo.md"
+      ]
     },
     {
       "slug": "archive-org",
@@ -99,167 +154,283 @@
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/archive-org",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/archive-org",
+      "summary": "Find archived URL snapshots and read metadata for books, videos, audio and software.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "查找网页历史快照，并读取书籍、视频、音频与软件的元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "art-institute-chicago",
-      "title": "art institute chicago",
+      "title": "Art Institute of Chicago",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/art-institute-chicago",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/art-institute-chicago",
+      "summary": "Look up artworks and check display status and gallery locations through the museum API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过博物馆 API 查询艺术品、展出状态和展厅位置。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "articulate-rise",
-      "title": "articulate rise",
+      "title": "Articulate Rise",
       "files": [
         "code-blocks.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/articulate-rise",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/articulate-rise",
+      "summary": "Understand course authoring, learner previews and nested iframe code blocks in Rise 360.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "了解 Rise 360 课程编辑、学员预览和嵌套 iframe 代码块。",
+      "listedFiles": [
+        "code-blocks.md"
+      ]
     },
     {
       "slug": "arxiv",
-      "title": "arxiv",
+      "title": "arXiv",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/arxiv",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/arxiv",
+      "summary": "Search preprints and retrieve paper metadata and abstracts through the Atom API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 Atom API 搜索预印本，获取论文元数据与摘要。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "arxiv-bulk",
-      "title": "arxiv bulk",
+      "title": "arXiv Bulk Research",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/arxiv-bulk",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/arxiv-bulk",
+      "summary": "Harvest paper metadata by subject or date and enrich it with citation information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "按学科或日期批量获取论文元数据，并补充引用信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "atlas",
-      "title": "atlas",
+      "title": "Atlas Recruitment",
       "files": [
         "overview.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/atlas",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/atlas",
+      "summary": "Navigate authorized recruitment workspaces, candidate pipelines and opportunity filters.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "在获授权的招聘工作区中浏览候选人流程、业务机会和筛选条件。",
+      "listedFiles": [
+        "overview.md"
+      ]
     },
     {
       "slug": "aviationweather",
-      "title": "aviationweather",
+      "title": "Aviation Weather",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/aviationweather",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/aviationweather",
+      "summary": "Read airport METAR and TAF reports and compare current flight-weather conditions.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "读取机场 METAR 与 TAF 报告，比较当前航空天气状况。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "bank-of-canada",
-      "title": "bank of canada",
+      "title": "Bank of Canada",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bank-of-canada",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bank-of-canada",
+      "summary": "Retrieve policy interest rates and USD/CAD exchange-rate observations using the Valet API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过 Valet API 查询政策利率和美元兑加元汇率数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "bbb",
-      "title": "bbb",
+      "title": "Better Business Bureau",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bbb",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bbb",
+      "summary": "Read business category pages, ratings, accreditation and complaint counts.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "读取企业分类页面、评分、认证信息与投诉数量。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "bible-api",
-      "title": "bible api",
+      "title": "Bible API",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bible-api",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bible-api",
+      "summary": "Look up individual Bible verses and compare supported translations through a JSON API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 JSON API 查询单节经文，并比较支持的译本。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "bigbang-hr",
-      "title": "bigbang hr",
+      "title": "Big Bang",
       "files": [
         "checkout.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bigbang-hr",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bigbang-hr",
+      "summary": "Upstream checkout instructions; excluded from this catalog.",
       "listOnWebsite": false,
       "flags": [
         "checkout"
+      ],
+      "category": "shopping",
+      "approach": "exclude",
+      "summaryZh": "上游结账操作指南，不列入本站目录。",
+      "listedFiles": [
+        "checkout.md"
       ]
     },
     {
       "slug": "bilbasen",
-      "title": "bilbasen",
+      "title": "Bilbasen",
       "files": [
         "search.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bilbasen",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bilbasen",
+      "summary": "Search used-car listings and read listing data from search-result pages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "搜索二手车信息，并读取搜索结果中的车辆数据。",
+      "listedFiles": [
+        "search.md"
+      ]
     },
     {
       "slug": "bilibili",
-      "title": "bilibili",
+      "title": "Bilibili",
       "files": [
         "navigation.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bilibili",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bilibili",
+      "summary": "Navigate video search, public creator pages and authorized personal-space features.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "浏览视频搜索、公开创作者页面，以及获授权账号的个人空间功能。",
+      "listedFiles": [
+        "navigation.md"
+      ]
     },
     {
       "slug": "bluesky",
-      "title": "bluesky",
+      "title": "Bluesky",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/bluesky",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/bluesky",
+      "summary": "Read public profiles, author feeds, people search results and discussion threads.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "读取公开账号资料、作者动态、用户搜索结果和讨论串。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "booking",
-      "title": "booking",
+      "title": "Frontier Booking",
       "files": [
         "frontier-checkout.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/booking",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/booking",
+      "summary": "Upstream airline checkout redirect; excluded from this catalog.",
       "listOnWebsite": false,
       "flags": [
         "checkout"
+      ],
+      "category": "travel",
+      "approach": "exclude",
+      "summaryZh": "指向上游航司结账指南的入口，不列入本站目录。",
+      "listedFiles": [
+        "frontier-checkout.md"
       ]
     },
     {
@@ -268,10 +439,18 @@
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/booking-com",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/booking-com",
+      "summary": "Navigate accommodation pages and inspect hotel search results in the browser.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "browser",
+      "summaryZh": "在浏览器中浏览住宿页面并查看酒店搜索结果。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "browser-use-cloud",
@@ -279,235 +458,401 @@
       "files": [
         "cloud.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/browser-use-cloud",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/browser-use-cloud",
+      "summary": "Upstream cloud lifecycle client, separate from AdsCrawl; not listed here.",
       "listOnWebsite": false,
       "flags": [
         "exclude"
       ],
       "otherFiles": [
         "cleanup-zombies.py"
+      ],
+      "category": "development",
+      "approach": "exclude",
+      "summaryZh": "上游云浏览器生命周期客户端，与 AdsCrawl 独立，不在本站列出。",
+      "listedFiles": [
+        "cloud.md"
       ]
     },
     {
       "slug": "camara-deputados",
-      "title": "camara deputados",
+      "title": "Brazil Chamber of Deputies",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/camara-deputados",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/camara-deputados",
+      "summary": "Find Brazilian bills by topic and inspect legislative progress and roll-call voting results.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "按主题查找巴西法案，查看立法进展和记名表决结果。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "capterra",
-      "title": "capterra",
+      "title": "Capterra",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/capterra",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/capterra",
+      "summary": "Read software product reviews, ratings and category listings from public pages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "api",
+      "summaryZh": "从公开页面读取软件产品评论、评分与分类列表。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "carbon-intensity",
-      "title": "carbon intensity",
+      "title": "Carbon Intensity",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/carbon-intensity",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/carbon-intensity",
+      "summary": "Compare forecast electricity carbon intensity for Great Britain and regional postcode areas.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "比较英国及邮编所在区域的电力碳强度预测。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "census-geocoder",
-      "title": "census geocoder",
+      "title": "US Census Geocoder",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/census-geocoder",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/census-geocoder",
+      "summary": "Convert US street addresses into coordinates and census geography identifiers.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "将美国街道地址转换为坐标及人口普查地理区域标识。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "centilebrain",
-      "title": "centilebrain",
+      "title": "CentileBrain",
       "files": [
         "generate-estimates.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/centilebrain",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/centilebrain",
+      "summary": "Understand the research interface for generating normative brain-morphometry deviation estimates.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "browser",
+      "summaryZh": "了解用于生成脑形态测量标准化偏差估计的研究界面。",
+      "listedFiles": [
+        "generate-estimates.md"
+      ]
     },
     {
       "slug": "cisa-kev",
-      "title": "cisa kev",
+      "title": "CISA KEV",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/cisa-kev",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/cisa-kev",
+      "summary": "Filter the known exploited vulnerabilities catalog by date or vendor and read remediation details.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "按日期或厂商筛选已知遭利用漏洞目录，并查看修复要求。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "cleveland-museum",
-      "title": "cleveland museum",
+      "title": "Cleveland Museum of Art",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/cleveland-museum",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/cleveland-museum",
+      "summary": "Find open-access artworks, artist metadata, credit lines and image download links.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "查找开放获取的艺术品、作者信息、署名说明和图像下载链接。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "clinicaltrials-gov",
-      "title": "clinicaltrials gov",
+      "title": "ClinicalTrials.gov",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/clinicaltrials-gov",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/clinicaltrials-gov",
+      "summary": "Search clinical studies by condition, location and status, then read individual study records.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "api",
+      "summaryZh": "按疾病、地区和状态搜索临床研究，并读取单项研究记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "coingecko",
-      "title": "coingecko",
+      "title": "CoinGecko",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/coingecko",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/coingecko",
+      "summary": "Look up cryptocurrency identifiers, prices and market metadata through the data API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过数据 API 查询加密货币标识、价格和市场元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "coinmarketcap",
-      "title": "coinmarketcap",
+      "title": "CoinMarketCap",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/coinmarketcap",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/coinmarketcap",
+      "summary": "Read cryptocurrency listings, market statistics, historical prices and exchange-pair data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "读取加密货币列表、市场统计、历史价格和交易对数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "costco",
-      "title": "costco",
+      "title": "Costco",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/costco",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/costco",
+      "summary": "Read browser-rendered product searches and use product pages for detailed item information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "mixed",
+      "summaryZh": "读取浏览器渲染的商品搜索结果，并从商品页面获取详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "cpsc-recalls",
-      "title": "cpsc recalls",
+      "title": "CPSC Product Recalls",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/cpsc-recalls",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/cpsc-recalls",
+      "summary": "Look up product recalls, hazards, affected quantities and published remedies.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "查询产品召回、危险因素、受影响数量及公开补救措施。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "craigslist",
-      "title": "craigslist",
+      "title": "Craigslist",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/craigslist",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/craigslist",
+      "summary": "Read public classified listings from server-rendered search pages with location and price filters.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "api",
+      "summaryZh": "通过地区和价格筛选，从服务端渲染的搜索页读取公开分类信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "crates-io",
-      "title": "crates io",
+      "title": "crates.io",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/crates-io",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/crates-io",
+      "summary": "Inspect Rust crate versions, download counts, repositories and dependent packages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "查询 Rust crate 版本、下载量、源码仓库及依赖该包的项目。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "crossref",
-      "title": "crossref",
+      "title": "Crossref",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/crossref",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/crossref",
+      "summary": "Find DOI metadata, authors, journals and citation records for scholarly works.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "查询学术作品的 DOI 元数据、作者、期刊和引用记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "ctrip",
-      "title": "ctrip",
+      "title": "携程 Ctrip",
       "files": [
         "hotels.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ctrip",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/ctrip",
+      "summary": "Navigate hotel search and room-detail pages to read accommodation and rate information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "browser",
+      "summaryZh": "浏览酒店搜索及房型详情页面，读取住宿与房价信息。",
+      "listedFiles": [
+        "hotels.md"
+      ]
     },
     {
       "slug": "dashboard",
-      "title": "dashboard",
+      "title": "Stripe Dashboard",
       "files": [
         "stripe.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/dashboard",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/dashboard",
+      "summary": "Find the Stripe guide for distinguishing live accounts, test mode and sandboxes.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "查找区分 Stripe 正式账号、测试模式和沙盒的指南。",
+      "listedFiles": [
+        "stripe.md"
+      ]
     },
     {
       "slug": "data-gov-my",
-      "title": "data gov my",
+      "title": "Malaysia Open Data",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/data-gov-my",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/data-gov-my",
+      "summary": "Read Malaysian fuel-price datasets, weather warnings and local forecasts.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "读取马来西亚燃油价格数据、天气预警和地方天气预报。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "data-gov-sg",
-      "title": "data gov sg",
+      "title": "Singapore Open Data",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/data-gov-sg",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/data-gov-sg",
+      "summary": "Read Singapore weather forecasts, local observations and air-quality datasets.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "读取新加坡天气预报、区域观测和空气质量数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "defillama",
-      "title": "defillama",
+      "title": "DefiLlama",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/defillama",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/defillama",
+      "summary": "Compare protocol and chain TVL, historical TVL series and yield-pool data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "比较协议与链的总锁仓量、历史序列和收益池数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "dev-to",
@@ -515,702 +860,1201 @@
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/dev-to",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/dev-to",
+      "summary": "Find developer articles by tag or author and read article bodies and profile metadata.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "按标签或作者查找开发者文章，读取正文和作者资料。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "dexscreener",
-      "title": "dexscreener",
+      "title": "DEX Screener",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/dexscreener",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/dexscreener",
+      "summary": "Search trading pairs and inspect token-pair, new-pair and token-boost information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "搜索交易对，查看代币交易对、新交易对和推广信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "digitraffic",
-      "title": "digitraffic",
+      "title": "Digitraffic",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/digitraffic",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/digitraffic",
+      "summary": "Find Finnish railway departures with scheduled and estimated times, tracks and cancellations.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "查询芬兰列车出发信息、计划与预计时间、站台及取消记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "docker-hub",
-      "title": "docker hub",
+      "title": "Docker Hub",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/docker-hub",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/docker-hub",
+      "summary": "Inspect public image repositories, tags, digests, platform variants and download sizes.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "查询公开镜像仓库、标签、摘要、平台变体和下载大小。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "docs",
-      "title": "Google Docs",
+      "title": "Google Sheets Workspace",
       "files": [
         "google-sheets.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/docs",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/docs",
+      "summary": "Find the spreadsheet guide for entering and verifying cell values in Google Sheets.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "查找在 Google Sheets 中输入和核验单元格值的指南。",
+      "listedFiles": [
+        "google-sheets.md"
+      ]
     },
     {
       "slug": "duckduckgo",
-      "title": "duckduckgo",
+      "title": "DuckDuckGo Instant Answers",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/duckduckgo",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/duckduckgo",
+      "summary": "Look up entity summaries, disambiguation data and instant answers, rather than general web results.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "查询实体摘要、消歧信息和即时答案；该接口不提供通用网页搜索列表。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "endoflife-date",
-      "title": "endoflife date",
+      "title": "endoflife.date",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/endoflife-date",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/endoflife-date",
+      "summary": "Check software release support status and end-of-life dates across a technology stack.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "检查技术栈中软件版本的支持状态和生命周期结束日期。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "energi-data-service",
-      "title": "energi data service",
+      "title": "Energi Data Service",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/energi-data-service",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/energi-data-service",
+      "summary": "Compare Denmark's day-ahead electricity prices by hour and bidding area.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "按小时和报价区域比较丹麦日前电价。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "entur",
-      "title": "entur",
+      "title": "Entur",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/entur",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/entur",
+      "summary": "Find Norwegian stop departures and plan journeys with expected times, delays and platforms.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "查询挪威站点发车信息，并结合预计时间、延误和站台规划行程。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "epss",
-      "title": "epss",
+      "title": "FIRST EPSS",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/epss",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/epss",
+      "summary": "Look up CVE exploitation probability estimates and percentiles for vulnerability triage.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "查询 CVE 被利用概率估计与百分位，辅助漏洞排查排序。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "european-parliament",
-      "title": "european parliament",
+      "title": "European Parliament",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/european-parliament",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/european-parliament",
+      "summary": "Read plenary voting items, outcomes, adopted texts and MEP directory information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "读取全会表决议题、结果、通过文本和欧洲议会议员资料。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "eurostat",
-      "title": "eurostat",
+      "title": "Eurostat",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/eurostat",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/eurostat",
+      "summary": "Compare unemployment indicators and related statistical series across European countries.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "比较欧洲各国失业率指标及相关统计序列。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "eventbrite",
-      "title": "eventbrite",
+      "title": "Eventbrite",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/eventbrite",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/eventbrite",
+      "summary": "Read public event listings and extract dates, venues, ticket information and event metadata.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "读取公开活动列表，提取日期、场地、票务信息和活动元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "expedia",
-      "title": "expedia",
+      "title": "Expedia",
       "files": [
         "api.md",
         "automation.md",
         "flights-search.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/expedia",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/expedia",
+      "summary": "Search hotel properties and flights using URL parameters and property lookup endpoints.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "mixed",
+      "summaryZh": "通过 URL 参数和酒店查询接口搜索酒店及航班。",
+      "listedFiles": [
+        "api.md",
+        "automation.md",
+        "flights-search.md"
+      ]
     },
     {
       "slug": "faa-nas-status",
-      "title": "faa nas status",
+      "title": "FAA NAS Status",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/faa-nas-status",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/faa-nas-status",
+      "summary": "Read airport ground stops, delays and closures from the FAA XML feed.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "读取 FAA XML 数据源中的机场停飞、延误及关闭信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "fdic-bankfind",
-      "title": "fdic bankfind",
+      "title": "FDIC BankFind",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/fdic-bankfind",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/fdic-bankfind",
+      "summary": "Look up bank insurance status, branches and failure records through the FDIC API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过 FDIC API 查询银行保险状态、分支机构和倒闭记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "federal-register",
-      "title": "federal register",
+      "title": "Federal Register",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/federal-register",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/federal-register",
+      "summary": "Find agency documents by publication date through the official API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过官方 API 按发布日期查找机构文件。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "feishu",
-      "title": "feishu",
+      "title": "Feishu Docs",
       "files": [
         "docx-scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/feishu",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/feishu",
+      "summary": "Read authorized Feishu documents, including virtualized text, images and document links.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "读取已获授权的飞书文档，包括虚拟滚动正文、图片和文档链接。",
+      "listedFiles": [
+        "docx-scraping.md"
+      ]
     },
     {
       "slug": "finviz",
-      "title": "finviz",
+      "title": "Finviz",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/finviz",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/finviz",
+      "summary": "Extract stock fundamentals and preset screener data from rendered HTML and embedded JSON.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "从页面 HTML 和内嵌 JSON 中提取股票基本面及预设筛选结果。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "flighthub",
-      "title": "flighthub",
+      "title": "FlightHub",
       "files": [
         "flights-search.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flighthub",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/flighthub",
+      "summary": "Search and inspect flight results in an interactive browser session.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "browser",
+      "summaryZh": "在交互式浏览器会话中搜索和查看航班结果。",
+      "listedFiles": [
+        "flights-search.md"
+      ]
     },
     {
       "slug": "flightradar24",
-      "title": "flightradar24",
+      "title": "Flightradar24",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flightradar24",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/flightradar24",
+      "summary": "Read airport boards and flight or aircraft history from browser-rendered pages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "browser",
+      "summaryZh": "从浏览器页面读取机场航班看板及航班、飞机历史记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "flipkart",
-      "title": "flipkart",
+      "title": "Flipkart",
       "files": [
         "shopping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flipkart",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/flipkart",
+      "summary": "Search products with URL filters and inspect product and delivery information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "使用 URL 筛选条件搜索商品，并查看商品及配送信息。",
+      "listedFiles": [
+        "shopping.md"
+      ]
     },
     {
       "slug": "flyfrontier",
-      "title": "flyfrontier",
+      "title": "Frontier checkout alias",
       "files": [
         "checkout.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/flyfrontier",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/flyfrontier",
+      "summary": "Checkout guide alias.",
       "listOnWebsite": false,
       "flags": [
         "checkout"
+      ],
+      "category": "travel",
+      "approach": "exclude",
+      "summaryZh": "结账指南别名。",
+      "listedFiles": [
+        "checkout.md"
       ]
     },
     {
       "slug": "fotmob",
-      "title": "fotmob",
+      "title": "FotMob",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/fotmob",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/fotmob",
+      "summary": "Read league tables, fixtures and match statistics from embedded page data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "sports",
+      "approach": "browser",
+      "summaryZh": "从页面内嵌数据中读取联赛积分榜、赛程和比赛统计。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "framer",
-      "title": "framer",
+      "title": "Framer",
       "files": [
         "editor.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/framer",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/framer",
+      "summary": "Navigate the web editor and work with its DOM controls and code editor.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "浏览网页编辑器，使用 DOM 控件和代码编辑器。",
+      "listedFiles": [
+        "editor.md"
+      ]
     },
     {
       "slug": "frankfurter",
-      "title": "frankfurter",
+      "title": "Frankfurter",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/frankfurter",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/frankfurter",
+      "summary": "Retrieve ECB currency reference rates through the provider-specific API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过指定数据提供方的 API 获取欧洲央行货币参考汇率。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "free-dictionary",
-      "title": "free dictionary",
+      "title": "Free Dictionary API",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/free-dictionary",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/free-dictionary",
+      "summary": "Look up English definitions, phonetics, examples and pronunciation links.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "查询英语释义、音标、例句和发音链接。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "frontier",
-      "title": "frontier",
+      "title": "Frontier checkout",
       "files": [
         "checkout.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/frontier",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/frontier",
+      "summary": "Checkout and payment flow.",
       "listOnWebsite": false,
       "flags": [
         "checkout"
+      ],
+      "category": "travel",
+      "approach": "exclude",
+      "summaryZh": "结账与付款流程。",
+      "listedFiles": [
+        "checkout.md"
       ]
     },
     {
       "slug": "gbif",
-      "title": "gbif",
+      "title": "GBIF",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gbif",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/gbif",
+      "summary": "Query species records and aggregate occurrence counts using the public API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过公开 API 查询物种记录并汇总出现次数。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "gemini",
-      "title": "gemini",
+      "title": "Gemini Spark",
       "files": [
         "spark-skills.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gemini",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/gemini",
+      "summary": "Locate and edit a named Spark skill, then verify the saved instructions.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "定位并编辑指定的 Spark Skill，再核对保存后的说明。",
+      "listedFiles": [
+        "spark-skills.md"
+      ]
     },
     {
       "slug": "geo-admin-ch",
-      "title": "geo admin ch",
+      "title": "Swiss Geoportal",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/geo-admin-ch",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/geo-admin-ch",
+      "summary": "Geocode Swiss addresses and retrieve coordinates and elevation through the federal geoportal API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "通过瑞士联邦地理门户 API 查询地址坐标和海拔。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "geonet",
-      "title": "geonet",
+      "title": "GeoNet",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/geonet",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/geonet",
+      "summary": "Read New Zealand earthquake records and monitored volcano alert levels.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "读取新西兰地震记录及受监测火山的警报等级。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "github",
-      "title": "github",
+      "title": "GitHub",
       "files": [
         "repo-actions.md",
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/github",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/github",
+      "summary": "Use the REST API for repository data and the browser for trending pages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "mixed",
+      "summaryZh": "使用 REST API 获取仓库数据，使用浏览器查看趋势页面。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "gleif",
-      "title": "gleif",
+      "title": "GLEIF",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gleif",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/gleif",
+      "summary": "Find legal entity identifiers, registration status and corporate relationships.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "查询法人机构识别编码、登记状态和企业关联关系。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "gmail",
-      "title": "gmail",
+      "title": "Gmail",
       "files": [
         "compose.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/gmail",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/gmail",
+      "summary": "Compose and send email workflows.",
+      "listOnWebsite": false,
+      "flags": [],
+      "category": "workplace",
+      "approach": "exclude",
+      "summaryZh": "邮件撰写与发送流程。",
+      "listedFiles": [
+        "compose.md"
+      ]
     },
     {
       "slug": "goodreads",
-      "title": "goodreads",
+      "title": "Goodreads",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/goodreads",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/goodreads",
+      "summary": "Read book, author, search and list data from HTML and structured page data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "从 HTML 和结构化页面数据中读取图书、作者、搜索及书单信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "google",
-      "title": "google",
+      "title": "Google Flights",
       "files": [
         "flights-multi-city.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/google",
+      "summary": "Build flight search links for multi-city routes and verify browser results.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "browser",
+      "summaryZh": "构建多城市航线的机票搜索链接，并核对浏览器中的结果。",
+      "listedFiles": [
+        "flights-multi-city.md"
+      ]
     },
     {
       "slug": "google-maps",
-      "title": "google maps",
+      "title": "Google Maps",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-maps",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/google-maps",
+      "summary": "Read place-search results and business details from page-loaded data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "从页面加载的数据中读取地点搜索结果和商家详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "google-patents",
-      "title": "google patents",
+      "title": "Google Patents",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-patents",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/google-patents",
+      "summary": "Extract patent claims, citations and family records from page HTML.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "mixed",
+      "summaryZh": "从页面 HTML 中提取专利权利要求、引证及专利族记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "google-play",
-      "title": "google play",
+      "title": "Google Play",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-play",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/google-play",
+      "summary": "Read app details and initial developer listings from structured page data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "从结构化页面数据中读取应用详情及开发者的首批应用列表。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "google-sheets",
-      "title": "google sheets",
+      "title": "Google Sheets",
       "files": [
         "writing-cells.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-sheets",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/google-sheets",
+      "summary": "Enter and verify cell values while accounting for autocomplete behavior.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "输入并核对单元格值，留意自动补全带来的变化。",
+      "listedFiles": [
+        "writing-cells.md"
+      ]
     },
     {
       "slug": "google-trends",
-      "title": "google trends",
+      "title": "Google Trends",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/google-trends",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/google-trends",
+      "summary": "Read regional trending searches through RSS and embedded page data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过 RSS 和页面内嵌数据读取各地区的热门搜索。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "grants-gov",
-      "title": "grants gov",
+      "title": "Grants.gov",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/grants-gov",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/grants-gov",
+      "summary": "Search federal grant opportunities and inspect eligibility and award details.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "搜索联邦资助机会，并查看申请资格和资助详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "hackernews",
-      "title": "hackernews",
+      "title": "Hacker News",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/hackernews",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/hackernews",
+      "summary": "Read front-page stories, search results and comment trees through HTTP and APIs.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过 HTTP 和 API 读取首页文章、搜索结果及评论树。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "home-depot",
-      "title": "home depot",
+      "title": "The Home Depot",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/home-depot",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/home-depot",
+      "summary": "Inspect product categories, specifications and store availability.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "查看商品分类、规格及门店供应情况。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "hubspot",
-      "title": "hubspot",
+      "title": "HubSpot",
       "files": [
         "private-app-webhooks.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/hubspot",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/hubspot",
+      "summary": "Inspect and edit webhook subscriptions for an existing private app.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "查看和编辑现有私有应用的 Webhook 订阅。",
+      "listedFiles": [
+        "private-app-webhooks.md"
+      ]
     },
     {
       "slug": "huggingface",
-      "title": "huggingface",
+      "title": "Hugging Face",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/huggingface",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/huggingface",
+      "summary": "Find models and datasets and read repository metadata through the Hub API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "通过 Hub API 查找模型和数据集，并读取仓库元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "icd-10-cm",
-      "title": "icd 10 cm",
+      "title": "ICD-10-CM",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/icd-10-cm",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/icd-10-cm",
+      "summary": "Look up diagnosis-code names using the NLM terminology search service.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "api",
+      "summaryZh": "使用 NLM 术语检索服务查询诊断编码名称。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "iherb",
-      "title": "iherb",
+      "title": "iHerb",
       "files": [
         "product-labels.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/iherb",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/iherb",
+      "summary": "Read exact product labels, package identifiers and product lifecycle information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "mixed",
+      "summaryZh": "读取准确的商品标签、包装标识和商品生命周期信息。",
+      "listedFiles": [
+        "product-labels.md"
+      ]
     },
     {
       "slug": "imdb",
-      "title": "imdb",
+      "title": "IMDb",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/imdb",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/imdb",
+      "summary": "Read movie charts, search results and related-title lists using stable title IDs.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "利用稳定的作品 ID 读取电影榜单、搜索结果和相关作品列表。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "itch-io",
-      "title": "itch io",
+      "title": "itch.io",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/itch-io",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/itch-io",
+      "summary": "Read game listings, detail pages and category RSS feeds.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "读取游戏列表、详情页和分类 RSS 数据源。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "jetblue",
-      "title": "jetblue",
+      "title": "JetBlue checkout",
       "files": [
         "checkout.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/jetblue",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/jetblue",
+      "summary": "Checkout and payment flow.",
       "listOnWebsite": false,
       "flags": [
         "checkout"
+      ],
+      "category": "travel",
+      "approach": "exclude",
+      "summaryZh": "结账与付款流程。",
+      "listedFiles": [
+        "checkout.md"
       ]
     },
     {
       "slug": "kmb",
-      "title": "kmb",
+      "title": "KMB",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/kmb",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/kmb",
+      "summary": "Find Hong Kong bus stops and upcoming arrivals through the open transport API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "通过开放交通 API 查找香港巴士站及预计到站时间。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "library-of-congress",
-      "title": "library of congress",
+      "title": "Library of Congress",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/library-of-congress",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/library-of-congress",
+      "summary": "Find digitized collections and read item metadata, image links and rights notes.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "检索数字馆藏，读取条目元数据、图片链接和权利说明。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "lichess",
-      "title": "lichess",
+      "title": "Lichess",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/lichess",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/lichess",
+      "summary": "Read the daily chess puzzle, source game and solution from page data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "sports",
+      "approach": "browser",
+      "summaryZh": "从页面数据中读取每日国际象棋谜题、原始棋局和解答。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "loom",
-      "title": "loom",
+      "title": "Loom",
       "files": [
         "folder-enumeration.md",
         "read-recording.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/loom",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/loom",
+      "summary": "Inspect authorized library folders and recording transcripts with timestamped visuals.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "mixed",
+      "summaryZh": "查看已获授权的视频库目录、录制转录文本和带时间戳的画面。",
+      "listedFiles": [
+        "folder-enumeration.md",
+        "read-recording.md"
+      ]
     },
     {
       "slug": "lulu",
-      "title": "lulu",
+      "title": "Lulu",
       "files": [
         "account-currency.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/lulu",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/lulu",
+      "summary": "Understand account currency behavior and verify the currency of Print API quotes.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "mixed",
+      "summaryZh": "了解账户币种的处理方式，并核对 Print API 报价的币种。",
+      "listedFiles": [
+        "account-currency.md"
+      ]
     },
     {
       "slug": "macrostrat",
-      "title": "macrostrat",
+      "title": "Macrostrat",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/macrostrat",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/macrostrat",
+      "summary": "Query geological map units, rock descriptions and source references by coordinates.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "按坐标查询地质图单元、岩石描述和资料来源。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "manus",
-      "title": "manus",
+      "title": "Manus",
       "files": [
         "tasks.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/manus",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/manus",
+      "summary": "Navigate agent tasks and inspect their progress and results in a signed-in session.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "在已登录的会话中浏览 Agent 任务，查看进度和结果。",
+      "listedFiles": [
+        "tasks.md"
+      ]
     },
     {
       "slug": "medlineplus",
-      "title": "medlineplus",
+      "title": "MedlinePlus",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/medlineplus",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/medlineplus",
+      "summary": "Find health-topic summaries and source page links through the official XML service.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "api",
+      "summaryZh": "通过官方 XML 服务查找健康主题摘要及原始页面链接。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "mercari",
-      "title": "mercari",
+      "title": "Mercari",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/mercari",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/mercari",
+      "summary": "Read marketplace search results, item condition, prices and seller details.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "读取交易平台的搜索结果、商品状况、价格和卖家信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "mermaid",
-      "title": "mermaid",
+      "title": "Mermaid Live",
       "files": [
         "render.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/mermaid",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/mermaid",
+      "summary": "Render diagrams in the web editor and verify that their syntax parses.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "在网页编辑器中渲染图表，并验证语法是否可解析。",
+      "listedFiles": [
+        "render.md"
+      ]
     },
     {
       "slug": "met-museum",
-      "title": "met museum",
+      "title": "The Met",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/met-museum",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/met-museum",
+      "summary": "Look up collection objects and gallery locations through the museum API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过博物馆 API 查询馆藏作品及展厅位置。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "microsoft-365",
@@ -1218,451 +2062,773 @@
       "files": [
         "domain-setup.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/microsoft-365",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/microsoft-365",
+      "summary": "Inspect custom-domain verification, DNS setup and mail-authentication controls.",
       "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "musicbrainz",
-      "title": "musicbrainz",
-      "files": [
-        "scraping.md"
+      "flags": [
+        "not-live-tested-with-adscrawl"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/musicbrainz",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "namecheap",
-      "title": "namecheap",
-      "files": [
-        "advanced-dns.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/namecheap",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "nasa",
-      "title": "nasa",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nasa",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "nhtsa",
-      "title": "nhtsa",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nhtsa",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "noaa",
-      "title": "noaa",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/noaa",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "noaa-space-weather",
-      "title": "noaa space weather",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/noaa-space-weather",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "nobel-prize",
-      "title": "nobel prize",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nobel-prize",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "npi-registry",
-      "title": "npi registry",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/npi-registry",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "nvd",
-      "title": "nvd",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nvd",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "nyc-open-data",
-      "title": "nyc open data",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/nyc-open-data",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "ods",
-      "title": "ods",
-      "files": [
-        "fact-sheets.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ods",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "oecd",
-      "title": "oecd",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/oecd",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "open-library",
-      "title": "open library",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/open-library",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "open-trivia",
-      "title": "open trivia",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/open-trivia",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "openalex",
-      "title": "openalex",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openalex",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "openfda",
-      "title": "openfda",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openfda",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "openfema",
-      "title": "openfema",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openfema",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "openstreetmap",
-      "title": "openstreetmap",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/openstreetmap",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "osv",
-      "title": "osv",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/osv",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "ourworldindata",
-      "title": "ourworldindata",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ourworldindata",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "outlook",
-      "title": "outlook",
-      "files": [
-        "webmail-compose.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/outlook",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "package-registries",
-      "title": "Package registries",
-      "files": [
-        "npm-pypi.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/package-registries",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "partsouq",
-      "title": "partsouq",
-      "files": [
-        "vin-lookup.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/partsouq",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "pegelonline",
-      "title": "pegelonline",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/pegelonline",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "perplexity",
-      "title": "perplexity",
-      "files": [
-        "computer.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/perplexity",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "pokeapi",
-      "title": "pokeapi",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/pokeapi",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "police-uk",
-      "title": "police uk",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/police-uk",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "polymarket",
-      "title": "polymarket",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/polymarket",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "poshmark",
-      "title": "poshmark",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/poshmark",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "producthunt",
-      "title": "producthunt",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/producthunt",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "pubmed",
-      "title": "pubmed",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/pubmed",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "qbo",
-      "title": "qbo",
-      "files": [
-        "report-export.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/qbo",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "reddit",
-      "title": "reddit",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/reddit",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "redfin",
-      "title": "redfin",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/redfin",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "rest-countries",
-      "title": "rest countries",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rest-countries",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "rightmove",
-      "title": "rightmove",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rightmove",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "rubygems",
-      "title": "rubygems",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rubygems",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "rxnorm",
-      "title": "rxnorm",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/rxnorm",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "salesforce",
-      "title": "salesforce",
-      "files": [],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/salesforce",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": [],
-      "otherFiles": [
-        ".gitkeep"
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "查看自定义域名验证、DNS 设置及邮件认证控件。",
+      "listedFiles": [
+        "domain-setup.md"
       ]
     },
     {
-      "slug": "scryfall",
-      "title": "scryfall",
+      "slug": "musicbrainz",
+      "title": "MusicBrainz",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/scryfall",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/musicbrainz",
+      "summary": "Query artists, recordings and releases through the music metadata API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过音乐元数据 API 查询艺人、录音和发行信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "namecheap",
+      "title": "Namecheap",
+      "files": [
+        "advanced-dns.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/namecheap",
+      "summary": "Locate and edit DNS records in the Advanced DNS interface.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "在 Advanced DNS 界面中定位和编辑 DNS 记录。",
+      "listedFiles": [
+        "advanced-dns.md"
+      ]
+    },
+    {
+      "slug": "nasa",
+      "title": "NASA",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/nasa",
+      "summary": "Retrieve NASA space and imagery datasets through their API endpoints.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 NASA API 获取太空和影像数据集。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "nhtsa",
+      "title": "NHTSA",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/nhtsa",
+      "summary": "Decode vehicle identifiers and retrieve recalls and complaints through official APIs.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过官方 API 解读车辆识别号码并查询召回及投诉记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "noaa",
+      "title": "NOAA Tides & Currents",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/noaa",
+      "summary": "Find stations and read tide predictions through the CO-OPS API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "通过 CO-OPS API 查找观测站并读取潮汐预测。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "noaa-space-weather",
+      "title": "NOAA Space Weather",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/noaa-space-weather",
+      "summary": "Read space-weather scales, geomagnetic indices and forecasts from NOAA feeds.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "从 NOAA 数据源读取空间天气等级、地磁指数及预报。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "nobel-prize",
+      "title": "Nobel Prize",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/nobel-prize",
+      "summary": "Find laureates, award motivations and prize details through the official API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过官方 API 查询获奖者、获奖理由及奖项详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "npi-registry",
+      "title": "NPI Registry",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/npi-registry",
+      "summary": "Look up US healthcare provider identities, taxonomy and practice addresses.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "api",
+      "summaryZh": "查询美国医疗服务提供方的身份、分类和执业地址。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "nvd",
+      "title": "NVD",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/nvd",
+      "summary": "Read CVE records, severity scores, affected products and references.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "读取 CVE 记录、严重程度评分、受影响产品和参考资料。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "nyc-open-data",
+      "title": "NYC Open Data",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/nyc-open-data",
+      "summary": "Query restaurant inspections and 311 service-request datasets through SODA.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过 SODA 查询餐厅检查和 311 服务请求数据集。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "ods",
+      "title": "NIH ODS",
+      "files": [
+        "fact-sheets.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/ods",
+      "summary": "Capture public nutrient fact sheets with their references and update dates.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "mixed",
+      "summaryZh": "获取公开的营养素资料页，保留参考资料和更新日期。",
+      "listedFiles": [
+        "fact-sheets.md"
+      ]
+    },
+    {
+      "slug": "oecd",
+      "title": "OECD",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/oecd",
+      "summary": "Retrieve country economic indicators through the official SDMX API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过官方 SDMX API 获取各国经济指标。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "open-library",
+      "title": "Open Library",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/open-library",
+      "summary": "Search books and retrieve work and edition records through HTTP APIs.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 HTTP API 搜索图书并获取作品和版本记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "open-trivia",
+      "title": "Open Trivia DB",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/open-trivia",
+      "summary": "Retrieve trivia questions by category and difficulty through the JSON API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过 JSON API 按分类和难度获取知识问答题目。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "openalex",
+      "title": "OpenAlex",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/openalex",
+      "summary": "Search scholarly works, authors, institutions and topics through the REST API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 REST API 检索学术作品、作者、机构和主题。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "openfda",
+      "title": "openFDA",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/openfda",
+      "summary": "Query food recall records and inspect products, reasons and classifications.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "api",
+      "summaryZh": "查询食品召回记录，查看商品、召回原因和分类。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "openfema",
+      "title": "OpenFEMA",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/openfema",
+      "summary": "Find disaster declarations and associated assistance programs by location.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "按地点查找灾害声明及相关援助项目。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "openstreetmap",
+      "title": "OpenStreetMap",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/openstreetmap",
+      "summary": "Use Nominatim for geocoding and Overpass for spatial queries.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "使用 Nominatim 查询地理编码，使用 Overpass 进行空间查询。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "osv",
+      "title": "OSV",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/osv",
+      "summary": "Check pinned package versions for known vulnerabilities and fixed releases.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "查询指定版本的软件包是否存在已知漏洞及对应修复版本。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "ourworldindata",
+      "title": "Our World in Data",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/ourworldindata",
+      "summary": "Retrieve chart data and citation metadata through public data endpoints.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过公开数据接口获取图表数据及引用元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "outlook",
+      "title": "Outlook Web",
+      "files": [
+        "webmail-compose.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/outlook",
+      "summary": "Email composition and sending workflows.",
+      "listOnWebsite": false,
+      "flags": [],
+      "category": "workplace",
+      "approach": "exclude",
+      "summaryZh": "邮件撰写与发送流程。",
+      "listedFiles": [
+        "webmail-compose.md"
+      ]
+    },
+    {
+      "slug": "package-registries",
+      "title": "npm & PyPI",
+      "files": [
+        "npm-pypi.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/package-registries",
+      "summary": "Read package metadata and download statistics from registry APIs.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "通过软件包仓库 API 读取包元数据和下载统计。",
+      "listedFiles": [
+        "npm-pypi.md"
+      ]
+    },
+    {
+      "slug": "partsouq",
+      "title": "PartSouq",
+      "files": [
+        "vin-lookup.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/partsouq",
+      "summary": "Look up vehicle-specific OEM parts and diagram references by VIN.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "按车辆识别号码查询对应的原厂配件及图解参考。",
+      "listedFiles": [
+        "vin-lookup.md"
+      ]
+    },
+    {
+      "slug": "pegelonline",
+      "title": "PEGELONLINE",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/pegelonline",
+      "summary": "Read German waterway gauge levels and recent measurement trends.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "读取德国水道测站的水位及近期测量趋势。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "perplexity",
+      "title": "Perplexity Computer",
+      "files": [
+        "computer.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/perplexity",
+      "summary": "Inspect agent task runs, progress and generated artifacts in the dashboard.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "在控制台中查看 Agent 任务运行、进度及生成的文件。",
+      "listedFiles": [
+        "computer.md"
+      ]
+    },
+    {
+      "slug": "pokeapi",
+      "title": "PokéAPI",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/pokeapi",
+      "summary": "Query Pokémon attributes, abilities and evolution chains through the REST API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过 REST API 查询宝可梦属性、能力和进化链。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "police-uk",
+      "title": "Police UK",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/police-uk",
+      "summary": "Retrieve published street-level crime data for a location and month.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "按地点和月份获取已公开的街道级犯罪数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "polymarket",
+      "title": "Polymarket",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/polymarket",
+      "summary": "Read market metadata, outcomes and prices through the public Gamma API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过公开 Gamma API 读取市场元数据、结果选项和价格。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "poshmark",
+      "title": "Poshmark",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/poshmark",
+      "summary": "Read brand and category listings from HTML and embedded listing data.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "api",
+      "summaryZh": "从 HTML 和内嵌商品数据中读取品牌及分类商品列表。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "producthunt",
+      "title": "Product Hunt",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/producthunt",
+      "summary": "Explore product listings and extract details from the rendered interface.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "浏览产品列表，并从网页界面中提取详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "pubmed",
+      "title": "PubMed",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/pubmed",
+      "summary": "Search biomedical publications and retrieve citations and abstracts through NCBI APIs.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 NCBI API 检索生物医学文献，获取引用信息和摘要。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "qbo",
+      "title": "QuickBooks Online",
+      "files": [
+        "report-export.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/qbo",
+      "summary": "Export a saved custom report to PDF using the visible report controls.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "通过报告界面中的控件，将已保存的自定义报告导出为 PDF。",
+      "listedFiles": [
+        "report-export.md"
+      ]
+    },
+    {
+      "slug": "reddit",
+      "title": "Reddit",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/reddit",
+      "summary": "Read public posts through JSON endpoints or authorized content in the browser.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "mixed",
+      "summaryZh": "通过 JSON 接口读取公开帖子，或在浏览器中读取已获授权的内容。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "redfin",
+      "title": "Redfin",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/redfin",
+      "summary": "Read property listings and listing details from search pages and page data.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "从搜索页面和页面数据中读取房产列表及详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "rest-countries",
+      "title": "REST Countries",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/rest-countries",
+      "summary": "Look up country names, codes, regions, currencies and related metadata.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "查询国家名称、代码、地区、货币及相关元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "rightmove",
+      "title": "Rightmove",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/rightmove",
+      "summary": "Read for-sale and rental listings through search-page data and location lookup.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "api",
+      "summaryZh": "通过搜索页面数据和地点查询读取待售及出租房源。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "rubygems",
+      "title": "RubyGems",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/rubygems",
+      "summary": "Look up gem versions, downloads, licenses and reverse dependencies.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "api",
+      "summaryZh": "查询 Ruby Gem 版本、下载量、许可证和反向依赖。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "rxnorm",
+      "title": "RxNorm",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/rxnorm",
+      "summary": "Normalize drug names and retrieve terminology identifiers and related product names.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "health",
+      "approach": "api",
+      "summaryZh": "规范化药品名称，获取术语标识和相关产品名称。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "salesforce",
+      "title": "Salesforce",
+      "files": [],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/salesforce",
+      "summary": "Empty upstream directory.",
+      "listOnWebsite": false,
+      "flags": [],
+      "otherFiles": [
+        ".gitkeep"
+      ],
+      "category": "workplace",
+      "approach": "exclude",
+      "summaryZh": "上游目录为空。",
+      "listedFiles": []
+    },
+    {
+      "slug": "scryfall",
+      "title": "Scryfall",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/scryfall",
+      "summary": "Search trading cards and read printing and price data through the official API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过官方 API 搜索集换式卡牌，读取印次和价格数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "sec-edgar",
@@ -1670,10 +2836,18 @@
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/sec-edgar",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/sec-edgar",
+      "summary": "Find company filings and structured financial data through SEC endpoints.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过 SEC 接口查找公司申报文件和结构化财务数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "shopify-admin",
@@ -1685,477 +2859,821 @@
         "knowledge-base.md",
         "polaris-inputs.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/shopify-admin",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/shopify-admin",
+      "summary": "Work with embedded admin apps, forms and knowledge-base entries using the correct frame and input controls.",
       "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "shopify-storefronts",
-      "title": "Shopify storefronts",
-      "files": [
-        "scraping.md"
+      "flags": [
+        "not-live-tested-with-adscrawl"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/shopify-storefronts",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "slack",
-      "title": "slack",
-      "files": [
-        "files.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/slack",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "sleeper",
-      "title": "sleeper",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/sleeper",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "smartlead",
-      "title": "smartlead",
-      "files": [
-        "mailbox-warmup.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/smartlead",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "smhi",
-      "title": "smhi",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/smhi",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "sofascore",
-      "title": "sofascore",
-      "files": [
-        "scraping.md"
-      ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/sofascore",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": []
-    },
-    {
-      "slug": "spreadshirt",
-      "title": "spreadshirt",
-      "files": [],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/spreadshirt",
-      "summary": "",
-      "listOnWebsite": true,
-      "flags": [],
-      "otherFiles": [
-        ".gitkeep"
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "使用正确的框架和输入控件操作后台嵌入应用、表单及知识库条目。",
+      "listedFiles": [
+        "README.md",
+        "embedded-apps.md",
+        "forms-app.md",
+        "knowledge-base.md",
+        "polaris-inputs.md"
       ]
     },
     {
-      "slug": "statistics-denmark",
-      "title": "statistics denmark",
+      "slug": "shopify-storefronts",
+      "title": "Shopify Storefronts",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/statistics-denmark",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/shopify-storefronts",
+      "summary": "Read public product catalogs and variants from storefront JSON endpoints.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "api",
+      "summaryZh": "通过店铺 JSON 接口读取公开商品目录及款式信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "slack",
+      "title": "Slack",
+      "files": [
+        "files.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/slack",
+      "summary": "Download user-requested shared files that the current workspace session can access.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "下载用户指定且当前工作区会话有权访问的共享文件。",
+      "listedFiles": [
+        "files.md"
+      ]
+    },
+    {
+      "slug": "sleeper",
+      "title": "Sleeper",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/sleeper",
+      "summary": "Read fantasy league rosters, matchups and trending players through the read-only API.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "sports",
+      "approach": "api",
+      "summaryZh": "通过只读 API 获取梦幻体育联赛阵容、对阵和热门球员。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "smartlead",
+      "title": "Smartlead",
+      "files": [
+        "mailbox-warmup.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/smartlead",
+      "summary": "Mailbox connection and warmup workflows.",
+      "listOnWebsite": false,
+      "flags": [],
+      "category": "workplace",
+      "approach": "exclude",
+      "summaryZh": "邮箱连接和预热流程。",
+      "listedFiles": []
+    },
+    {
+      "slug": "smhi",
+      "title": "SMHI",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/smhi",
+      "summary": "Read Swedish point forecasts, observations and active weather warnings.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "读取瑞典地点天气预报、观测数据和有效天气警报。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "sofascore",
+      "title": "Sofascore",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/sofascore",
+      "summary": "Inspect page-loaded player statistics, match events and lineups.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "sports",
+      "approach": "browser",
+      "summaryZh": "查看页面加载的球员统计、比赛事件和阵容。",
+      "listedFiles": [
+        "scraping.md"
+      ]
+    },
+    {
+      "slug": "spreadshirt",
+      "title": "Spreadshirt",
+      "files": [],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/spreadshirt",
+      "summary": "Empty upstream directory.",
+      "listOnWebsite": false,
+      "flags": [],
+      "otherFiles": [
+        ".gitkeep"
+      ],
+      "category": "shopping",
+      "approach": "exclude",
+      "summaryZh": "上游目录为空。",
+      "listedFiles": []
+    },
+    {
+      "slug": "statistics-denmark",
+      "title": "Statistics Denmark",
+      "files": [
+        "scraping.md"
+      ],
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/statistics-denmark",
+      "summary": "Discover statistical tables and retrieve population or other indicator data.",
+      "listOnWebsite": true,
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "查找统计表并获取人口或其他指标数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "statistics-norway",
-      "title": "statistics norway",
+      "title": "Statistics Norway",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/statistics-norway",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/statistics-norway",
+      "summary": "Search statistical tables and retrieve the latest available periods through PxWebApi.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过 PxWebApi 搜索统计表并获取最新可用时期的数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "statistics-sweden",
-      "title": "statistics sweden",
+      "title": "Statistics Sweden",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/statistics-sweden",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/statistics-sweden",
+      "summary": "Find statistical tables and retrieve selected variables and periods through PxWebApi.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过 PxWebApi 查找统计表，获取指定变量和时期的数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "steam",
-      "title": "steam",
+      "title": "Steam",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/steam",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/steam",
+      "summary": "Read game details and regional price information through store data endpoints.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过商店数据接口读取游戏详情和地区价格信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "stripe",
-      "title": "stripe",
+      "title": "Stripe",
       "files": [
         "account-sandboxes.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/stripe",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/stripe",
+      "summary": "Distinguish account Test mode from separate sandboxes before configuring test resources.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "在配置测试资源前，区分账户 Test mode 和独立沙盒。",
+      "listedFiles": [
+        "account-sandboxes.md"
+      ]
     },
     {
       "slug": "substack",
-      "title": "substack",
+      "title": "Substack",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/substack",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/substack",
+      "summary": "Read public publication posts, available previews and RSS metadata.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "读取公开出版内容、可用预览和 RSS 元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "supabase",
-      "title": "supabase",
+      "title": "Supabase",
       "files": [
         "dashboard.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/supabase",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/supabase",
+      "summary": "Navigate the SQL editor and inspect project identity and permissions.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "browser",
+      "summaryZh": "浏览 SQL 编辑器，核对项目身份和权限。",
+      "listedFiles": [
+        "dashboard.md"
+      ]
     },
     {
       "slug": "swapi",
-      "title": "swapi",
+      "title": "SWAPI",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/swapi",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/swapi",
+      "summary": "Look up Star Wars characters, starships and related records through the REST API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "通过 REST API 查询星球大战角色、星舰及关联记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "swiss-transport",
-      "title": "swiss transport",
+      "title": "Swiss Transport",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/swiss-transport",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/swiss-transport",
+      "summary": "Find stations and read train connections, platforms, delays and transfers.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "查找车站，读取列车接续、站台、延误和换乘信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "tasksquad-ai",
-      "title": "Tasksquad AI",
+      "title": "TaskSquad",
       "files": [
         "agents.md",
         "auth.md",
         "tasks.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tasksquad-ai",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/tasksquad-ai",
+      "summary": "Inspect agent status, task inboxes and task progress in an authenticated workspace.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "在已登录的工作区中查看 Agent 状态、任务收件箱和进度。",
+      "listedFiles": [
+        "agents.md",
+        "auth.md",
+        "tasks.md"
+      ]
     },
     {
       "slug": "tcgplayer",
-      "title": "tcgplayer",
+      "title": "TCGplayer",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tcgplayer",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/tcgplayer",
+      "summary": "Read card search results, market prices and listing details loaded by the page.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "读取页面加载的卡牌搜索结果、市场价格和商品详情。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "ted-tenders",
-      "title": "ted tenders",
+      "title": "TED Tenders",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ted-tenders",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/ted-tenders",
+      "summary": "Search EU tender notices and inspect buyers, deadlines and source links.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "搜索欧盟招标公告，查看采购方、截止日期和原始链接。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "tfl",
-      "title": "tfl",
+      "title": "Transport for London",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tfl",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/tfl",
+      "summary": "Read Tube line status and station arrival predictions through the Unified API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "api",
+      "summaryZh": "通过 Unified API 读取伦敦地铁线路状态和车站到站预测。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "thetechgeeks",
-      "title": "thetechgeeks",
+      "title": "The Tech Geeks",
       "files": [
         "pricing.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/thetechgeeks",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/thetechgeeks",
+      "summary": "Read product prices from JSON and cross-check availability in the page.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "mixed",
+      "summaryZh": "从 JSON 读取商品价格，并在页面中核对供应情况。",
+      "listedFiles": [
+        "pricing.md"
+      ]
     },
     {
       "slug": "thorne",
-      "title": "thorne",
+      "title": "Thorne",
       "files": [
         "product-labels.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/thorne",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/thorne",
+      "summary": "Inspect rendered product ingredients, identifiers and lifecycle notices.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "查看页面中的商品成分、标识和生命周期公告。",
+      "listedFiles": [
+        "product-labels.md"
+      ]
     },
     {
       "slug": "ticketmaster",
-      "title": "ticketmaster",
+      "title": "Ticketmaster",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/ticketmaster",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/ticketmaster",
+      "summary": "Read event listings, dates and venues and use the page controls for more results.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "读取活动列表、日期和场馆，通过页面控件查看更多结果。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "treasury-fiscal-data",
-      "title": "treasury fiscal data",
+      "title": "U.S. Treasury Fiscal Data",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/treasury-fiscal-data",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/treasury-fiscal-data",
+      "summary": "Retrieve public-debt, exchange-rate and interest-rate datasets through the official API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "finance",
+      "approach": "api",
+      "summaryZh": "通过官方 API 获取公共债务、汇率和利率数据集。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "trello",
-      "title": "trello",
+      "title": "Trello",
       "files": [
         "boards-and-lists.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/trello",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/trello",
+      "summary": "Read boards, lists and cards available to the signed-in workspace session.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "读取已登录工作区会话可访问的看板、列表和卡片。",
+      "listedFiles": [
+        "boards-and-lists.md"
+      ]
     },
     {
       "slug": "trulia",
-      "title": "trulia",
+      "title": "Trulia",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/trulia",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/trulia",
+      "summary": "Read sale and rental listings and key property facts from embedded page data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "shopping",
+      "approach": "browser",
+      "summaryZh": "从页面内嵌数据中读取出售及出租房源和主要房产信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "tvmaze",
-      "title": "tvmaze",
+      "title": "TVmaze",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/tvmaze",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/tvmaze",
+      "summary": "Search shows and retrieve episode lists, schedules and cast data.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "api",
+      "summaryZh": "搜索节目，获取剧集列表、播出时间和演员信息。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "twitch",
-      "title": "twitch",
+      "title": "Twitch",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/twitch",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/twitch",
+      "summary": "Read live channel listings by category and inspect channel profile information.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "按分类读取直播频道列表，并查看频道资料。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "uniprot",
-      "title": "uniprot",
+      "title": "UniProt",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/uniprot",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/uniprot",
+      "summary": "Find reviewed protein records and retrieve accession, sequence and function metadata.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "查找已审阅的蛋白质记录，获取登录号、序列和功能元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "upwork",
-      "title": "upwork",
+      "title": "Upwork",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/upwork",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/upwork",
+      "summary": "Read public job posts, budgets, skill requirements and available client metadata.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "mixed",
+      "summaryZh": "读取公开职位、预算、技能要求和可用的客户元数据。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "usgs-earthquake",
-      "title": "usgs earthquake",
+      "title": "USGS Earthquakes",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/usgs-earthquake",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/usgs-earthquake",
+      "summary": "Query earthquakes by location and time or read real-time GeoJSON feeds.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "按地点和时间查询地震，或读取实时 GeoJSON 数据源。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "usgs-elevation",
-      "title": "usgs elevation",
+      "title": "USGS Elevation",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/usgs-elevation",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/usgs-elevation",
+      "summary": "Retrieve ground elevation for coordinates or points along a route.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "查询指定坐标或沿线路径点的地面海拔。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "vercel",
-      "title": "vercel",
+      "title": "Vercel",
       "files": [
         "archive-and-audit.md",
         "observability.md",
         "vercel.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/vercel",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/vercel",
+      "summary": "Inspect project identity, deployment sources, analytics and request traffic.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "development",
+      "approach": "mixed",
+      "summaryZh": "核对项目身份、部署来源、访问分析和请求流量。",
+      "listedFiles": [
+        "archive-and-audit.md",
+        "observability.md",
+        "vercel.md"
+      ]
     },
     {
       "slug": "wayback-machine",
-      "title": "wayback machine",
+      "title": "Wayback Machine",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wayback-machine",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/wayback-machine",
+      "summary": "Find archived page captures through the CDX API and retrieve snapshots.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "通过 CDX API 查找网页归档记录并获取快照。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "weather",
-      "title": "weather",
+      "title": "Weather APIs",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/weather",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/weather",
+      "summary": "Retrieve current weather and forecasts through HTTP weather services.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "maps-environment",
+      "approach": "api",
+      "summaryZh": "通过 HTTP 天气服务获取当前天气和预报。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "wehotel",
-      "title": "wehotel",
+      "title": "Jinjiang WeHotel",
       "files": [
         "hotels.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wehotel",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/wehotel",
+      "summary": "Read hotel listings, room types and displayed rate plans from rendered pages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "travel",
+      "approach": "browser",
+      "summaryZh": "从浏览器页面读取酒店列表、房型和显示的价格方案。",
+      "listedFiles": [
+        "hotels.md"
+      ]
     },
     {
       "slug": "wellfound",
-      "title": "wellfound",
+      "title": "Wellfound",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wellfound",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/wellfound",
+      "summary": "Read startup job listings, company profiles and company culture pages.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "workplace",
+      "approach": "browser",
+      "summaryZh": "读取初创企业职位、公司资料和企业文化页面。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "weread",
-      "title": "weread",
+      "title": "WeRead",
       "files": [
         "read.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/weread",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/weread",
+      "summary": "Navigate book discovery, detail and reader pages in an authorized session.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "在已获授权的会话中浏览图书发现、详情和阅读页面。",
+      "listedFiles": [
+        "read.md"
+      ]
     },
     {
       "slug": "wikidata",
-      "title": "wikidata",
+      "title": "Wikidata",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wikidata",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/wikidata",
+      "summary": "Look up entities, statements and linked identifiers through pages and official APIs.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "mixed",
+      "summaryZh": "通过页面和官方 API 查询实体、声明及关联标识。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "wikipedia",
-      "title": "wikipedia",
+      "title": "Wikipedia",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/wikipedia",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/wikipedia",
+      "summary": "Read article text, infoboxes and sections while checking redirects and disambiguation.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "mixed",
+      "summaryZh": "读取文章正文、信息框和章节，并核对重定向及消歧义情况。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "world-bank",
-      "title": "world bank",
+      "title": "World Bank",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/world-bank",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/world-bank",
+      "summary": "Retrieve country indicators and time series through the open data API.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "public-data",
+      "approach": "api",
+      "summaryZh": "通过开放数据 API 获取各国指标和时间序列。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "worms",
-      "title": "worms",
+      "title": "WoRMS",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/worms",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/worms",
+      "summary": "Resolve marine species names and retrieve classification and distribution records.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "research",
+      "approach": "api",
+      "summaryZh": "解析海洋物种名称，获取分类和分布记录。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "x",
@@ -2164,33 +3682,59 @@
         "article-source-recovery.md",
         "posting.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/x",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/x",
+      "summary": "Find canonical article sources linked from public posts and article cards.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "从公开帖子和文章卡片中查找文章的原始来源。",
+      "listedFiles": [
+        "article-source-recovery.md"
+      ]
     },
     {
       "slug": "xiaohongshu",
-      "title": "小红书",
+      "title": "Xiaohongshu",
       "files": [
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/xiaohongshu",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/xiaohongshu",
+      "summary": "Navigate desktop search results and inspect search and sorting controls.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "browser",
+      "summaryZh": "浏览桌面端搜索结果，查看搜索和排序控件。",
+      "listedFiles": [
+        "scraping.md"
+      ]
     },
     {
       "slug": "youtube",
-      "title": "youtube",
+      "title": "YouTube",
       "files": [
         "playback.md",
         "scraping.md"
       ],
-      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/main/agent-workspace/domain-skills/youtube",
-      "summary": "",
+      "upstreamUrl": "https://github.com/browser-use/browser-harness/tree/83bd7548823fd9fee65463014a79c35ff338ec3d/agent-workspace/domain-skills/youtube",
+      "summary": "Read public video metadata through oEmbed or page data and inspect visible transcripts.",
       "listOnWebsite": true,
-      "flags": []
+      "flags": [
+        "not-live-tested-with-adscrawl"
+      ],
+      "category": "media",
+      "approach": "mixed",
+      "summaryZh": "通过 oEmbed 或页面数据读取公开视频元数据，并查看可见转录文本。",
+      "listedFiles": [
+        "playback.md",
+        "scraping.md"
+      ]
     }
-  ]
+  ],
+  "summaryReviewedAt": "2026-12-06"
 }

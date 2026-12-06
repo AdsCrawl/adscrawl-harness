@@ -18,8 +18,8 @@ git clone https://github.com/AdsCrawl/adscrawl-harness.git
 
 Common destinations (confirm against your agent's current docs):
 
-- Claude Code / many agents: `~/.agents/skills/adscrawl-harness`
-- Codex: `$CODEX_HOME/skills/adscrawl-harness`
+- Claude Code: `~/.claude/skills/adscrawl-harness` ([official skill locations](https://code.claude.com/docs/en/skills)).
+- Codex: `~/.agents/skills/adscrawl-harness` (link or copy the complete `skills/` directory).
 
 Also install a Browser Harness CLI, recommended:
 
@@ -44,3 +44,5 @@ This repository has no version manifest or automatic publication workflow. Submi
 ## Domain skills catalog
 
 This repo does not vendor Browser Harness domain skill files. A metadata index is in [`catalog/domain-skills.json`](catalog/domain-skills.json), for the official AdsCrawl pages that introduce each site skill. To use a skill at runtime, copy the upstream `agent-workspace/domain-skills` directory into `$BH_AGENT_WORKSPACE/domain-skills` and set `BH_DOMAIN_SKILLS=1`.
+
+The metadata catalog includes bilingual summaries and scoped source-file links. Browse the [English directory](https://www.adscrawl.net/integrations/browser-skills/) or [中文目录](https://www.adscrawl.net/zh/integrations/browser-skills/). Installation and lifecycle guidance is available in [Mintlify](https://docs.adscrawl.net/sdks/harness). Site knowledge remains upstream and has not been live-tested with AdsCrawl.
