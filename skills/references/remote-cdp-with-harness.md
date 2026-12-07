@@ -15,9 +15,9 @@ The AdsCrawl + Browser Harness connection has not been live-tested. Use the offi
 - Do not set `BU_BROWSER_ID`. Harness treats it as a Browser Use Cloud browser and may call that product's stop API on exit.
 - Do not call `start_remote_daemon()` or `stop_remote_daemon()`. Those start and stop Browser Use Cloud, not AdsCrawl.
 
-## Why BU_CDP_URL is the wrong variable here
+## Use explicit WebSocket discovery
 
-Harness resolves `BU_CDP_URL` by requesting `{base}/json/version` after stripping a trailing slash from the base URL. If `url` is `https://api.adscrawl.net/cdp/sessions/{id}?token=...`, the request becomes a malformed path with the query string in the wrong place. Always discover `webSocketDebuggerUrl` and set `BU_CDP_WS`.
+Earlier Harness releases built the discovery URL by joining strings, which misplaced a `?token=` query. Browser Harness 0.1.16 fixes that upstream behavior. This integration still uses the AdsCrawl discovery endpoint and exports its returned `webSocketDebuggerUrl` as `BU_CDP_WS`. The updated HTTPS path has not been live-tested against AdsCrawl; do not infer compatibility from the upstream fix alone.
 
 ## CLI configuration
 
@@ -68,7 +68,7 @@ trap - EXIT
 1. Export `BU_CDP_WS` only (no `BU_CDP_URL`, no `BU_BROWSER_ID`, no `BROWSER_USE_API_KEY`).
 2. Reuse the existing tab before navigation. Unverified: `Target.createTarget` / `new_tab()` may be blocked by worker policy.
 3. Set `BH_IPC_TIMEOUT` when the remote browser is slower than local Chrome.
-4. Optional site knowledge: copy upstream `agent-workspace/domain-skills` into `$BH_AGENT_WORKSPACE/domain-skills` and set `BH_DOMAIN_SKILLS=1`. The CLI package does not include that directory. The list of sites for humans and the official website is `catalog/domain-skills.json`, not the skill bodies.
+4. Optional site knowledge: use `scripts/sync_domain_skills.py` to install pinned upstream guides into `$BH_AGENT_WORKSPACE/domain-skills` and set `BH_DOMAIN_SKILLS=1`. The CLI package does not include that directory. The list of sites for humans and the official website is `catalog/domain-skills.json`, not the skill bodies.
 5. When finished, delete the AdsCrawl session, even if Harness already exited.
 
 Temporary sessions do not include the operator's local Chrome cookies. Inject authorized cookies at create time, or use a Cloud Browser profile.

@@ -18,12 +18,14 @@ Use `ADSCRAWL_API_KEY` from the host's existing secret mechanism. The HTTP API b
 Install a Browser Harness CLI (Python 3.11+). Recommended:
 
 ```bash
-uv tool install --python 3.12 browser-harness
+uv tool install --python 3.12 browser-harness==0.1.16
 ```
 
 Upstream also documents `uv tool install browser-use`. Either CLI can accept `BU_CDP_WS`. Do not attach `browser-use --cli-mcp` or `browser-harness-mcp` as if it were AdsCrawl MCP (`https://api.adscrawl.net/mcp`). The docs search MCP at `https://docs.adscrawl.net/mcp` does not control a browser.
 
 This skill directory must stay complete: `SKILL.md`, `references/`, and `scripts/`.
+
+The engine baseline is `browser-harness==0.1.16`, reviewed from upstream source on 7 December 2026. The domain-guide snapshot is separately pinned to `83bd7548823fd9fee65463014a79c35ff338ec3d`. Neither pin is a live AdsCrawl compatibility certification. Version 0.1.16 fixes CDP URL query handling; this integration still uses official discovery and `BU_CDP_WS`. See the [installation paths and cloud-agent scope](https://github.com/AdsCrawl/adscrawl-harness#install-the-skill).
 
 ## Choose the workflow
 
@@ -70,7 +72,7 @@ BU_NAME=adscrawl1 BH_IPC_TIMEOUT=60 browser-harness
 
 4. Always `DELETE /cdp/sessions/{sessionId}` when the task ends, including failures. Closing the Harness daemon, dropping the WebSocket, or closing a live viewer does not stop billing and is not a confirmed cleanup.
 
-Do not assign AdsCrawl `cdpBaseUrl` (an `https://...` URL with `?token=`) to `BU_CDP_URL`. Harness would request `{url}/json/version`, which breaks the query string. Always run official discovery and set `BU_CDP_WS` to `webSocketDebuggerUrl`:
+Do not assign AdsCrawl `cdpBaseUrl` (an `https://...` URL with `?token=`) to `BU_CDP_URL`. Earlier Harness releases joined this URL incorrectly; 0.1.16 fixes query handling. The AdsCrawl HTTPS route has not been live-tested with that change. Always run official discovery and set `BU_CDP_WS` to `webSocketDebuggerUrl`:
 
 `GET https://api.adscrawl.net/cdp/sessions/{sessionId}/json/version?token=DATA_TOKEN`
 
@@ -92,8 +94,18 @@ References: https://docs.adscrawl.net/api-reference/cloud-browsers-start, https:
 
 Browser Harness domain skills are not installed by the CLI package, and `browser-use skill install` does not install them either. They are off by default.
 
-To enable them at runtime, copy `agent-workspace/domain-skills` from https://github.com/browser-use/browser-harness into `$BH_AGENT_WORKSPACE/domain-skills` (default workspace: `~/.config/browser-harness/agent-workspace`) and set `BH_DOMAIN_SKILLS=1`. Matching uses the first hostname label after stripping `www.` (`docs.google.com` → `docs`). If the task is site-specific, read every file in the matching `domain-skills/<site>/` directory before inventing an approach.
+Run from this installed skill directory (no API key or browser session is needed):
 
+```bash
+set -e
+export BH_AGENT_WORKSPACE="$HOME/.config/adscrawl-harness/domain-workspace"
+python3 scripts/sync_domain_skills.py
+export BH_DOMAIN_SKILLS=1
+```
+
+The helper reads `references/domain-skills-source.json`, verifies the pinned archive and installs only the upstream guides, license and receipt into `$BH_AGENT_WORKSPACE/domain-skills`. Keep these exports in the shell that runs Harness. It does not edit shell startup files. Existing nonempty directories require an explicitly reviewed `--force` replacement; do not infer permission to replace user customizations. See the [sync reference](references/domain-skills-installation.md) for offline archives and recovery.
+
+Matching uses the first hostname label after stripping `www.` (`docs.google.com` → `docs`). The website's applicable-host metadata is informational, not a runtime routing configuration. For aliases or tenant subdomains, tell the agent to read the exact folder and the listed guide files.
 This repository does not vendor those markdown bodies. The human-facing list of sites lives in [`catalog/domain-skills.json`](https://github.com/AdsCrawl/adscrawl-harness/blob/main/catalog/domain-skills.json) and is intended for the official AdsCrawl Browser Skills pages (`/zh/integrations/browser-skills/` and per-site pages). Preserve upstream copyright and MIT notices. Do not treat upstream notes as AdsCrawl-verified. Skip payment checkouts, unauthenticated posting or messaging, and anything that sets up Browser Use Cloud. Prefer a site's public API or AdsCrawl HTTP when the upstream skill itself says not to use a browser.
 
 ## Login walls, files, and captchas

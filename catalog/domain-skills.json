@@ -2,7 +2,7 @@
   "sourceRepo": "https://github.com/browser-use/browser-harness",
   "sourcePath": "agent-workspace/domain-skills",
   "sourceRef": "main@83bd7548823fd9fee65463014a79c35ff338ec3d",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-07",
   "timezone": "Asia/Shanghai",
   "notes": "Bilingual editorial summaries based on the pinned upstream guides. Metadata review is not live AdsCrawl compatibility testing. listedFiles scopes the advertised guide files; excluded flows remain upstream and are not recommended here. Prefer the API/HTTP path when the source recommends it.",
   "counts": {
@@ -31,6 +31,17 @@
       "listedFiles": [
         "job-search.md",
         "navigation.md"
+      ],
+      "hosts": [
+        "www.zhipin.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/BOSS-zhipin/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/BOSS-zhipin/。",
+      "hostSources": [
+        {
+          "host": "www.zhipin.com",
+          "file": "job-search.md"
+        }
       ]
     },
     {
@@ -50,6 +61,17 @@
       "summaryZh": "查找 Microsoft 365 管理中心的自定义域名配置指南。",
       "listedFiles": [
         "microsoft-365.md"
+      ],
+      "hosts": [
+        "admin.cloud.microsoft"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "admin.cloud.microsoft",
+          "file": "microsoft-365.md"
+        }
       ]
     },
     {
@@ -69,6 +91,17 @@
       "summaryZh": "通过目录 API 查找公开的 Skill、Agent、MCP 服务和配置条目。",
       "listedFiles": [
         "discovery.md"
+      ],
+      "hosts": [
+        "agentlist.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "agentlist.com",
+          "file": "discovery.md"
+        }
       ]
     },
     {
@@ -88,7 +121,11 @@
       "summaryZh": "上游结账操作指南，不列入本站目录。",
       "listedFiles": [
         "checkout.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "ap",
@@ -107,6 +144,17 @@
       "summaryZh": "从 Namecheap 账号面板入口查找高级 DNS 配置指南。",
       "listedFiles": [
         "namecheap.md"
+      ],
+      "hosts": [
+        "ap.www.namecheap.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "ap.www.namecheap.com",
+          "file": "namecheap.md"
+        }
       ]
     },
     {
@@ -126,6 +174,17 @@
       "summaryZh": "浏览公司与联系人搜索、管理筛选条件，并区分已保存搜索和列表。",
       "listedFiles": [
         "search-and-lists.md"
+      ],
+      "hosts": [
+        "app.apollo.io"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/apollo/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/apollo/。",
+      "hostSources": [
+        {
+          "host": "app.apollo.io",
+          "file": "search-and-lists.md"
+        }
       ]
     },
     {
@@ -146,6 +205,17 @@
       "summaryZh": "从应用域名入口查找 Apollo 搜索指南。",
       "listedFiles": [
         "apollo.md"
+      ],
+      "hosts": [
+        "app.apollo.io"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "app.apollo.io",
+          "file": "apollo.md"
+        }
       ]
     },
     {
@@ -165,6 +235,22 @@
       "summaryZh": "查找网页历史快照，并读取书籍、视频、音频与软件的元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "archive.org",
+        "web.archive.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/archive-org/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/archive-org/。",
+      "hostSources": [
+        {
+          "host": "archive.org",
+          "file": "scraping.md"
+        },
+        {
+          "host": "web.archive.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -184,6 +270,22 @@
       "summaryZh": "通过博物馆 API 查询艺术品、展出状态和展厅位置。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.artic.edu",
+        "api.artic.edu"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/art-institute-chicago/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/art-institute-chicago/。",
+      "hostSources": [
+        {
+          "host": "www.artic.edu",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.artic.edu",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -203,7 +305,11 @@
       "summaryZh": "了解 Rise 360 课程编辑、学员预览和嵌套 iframe 代码块。",
       "listedFiles": [
         "code-blocks.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "The source uses rise.{instance}.articulate.com; read the articulate-rise folder explicitly.",
+      "hostNotesZh": "上游使用 rise.{instance}.articulate.com，需明确读取 articulate-rise 目录。",
+      "hostSources": []
     },
     {
       "slug": "arxiv",
@@ -222,6 +328,22 @@
       "summaryZh": "通过 Atom API 搜索预印本，获取论文元数据与摘要。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "arxiv.org",
+        "export.arxiv.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/arxiv/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/arxiv/。",
+      "hostSources": [
+        {
+          "host": "arxiv.org",
+          "file": "scraping.md"
+        },
+        {
+          "host": "export.arxiv.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -241,6 +363,22 @@
       "summaryZh": "按学科或日期批量获取论文元数据，并补充引用信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "oaipmh.arxiv.org",
+        "export.arxiv.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/arxiv-bulk/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/arxiv-bulk/。",
+      "hostSources": [
+        {
+          "host": "oaipmh.arxiv.org",
+          "file": "scraping.md"
+        },
+        {
+          "host": "export.arxiv.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -260,6 +398,17 @@
       "summaryZh": "在获授权的招聘工作区中浏览候选人流程、业务机会和筛选条件。",
       "listedFiles": [
         "overview.md"
+      ],
+      "hosts": [
+        "my.recruitwithatlas.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/atlas/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/atlas/。",
+      "hostSources": [
+        {
+          "host": "my.recruitwithatlas.com",
+          "file": "overview.md"
+        }
       ]
     },
     {
@@ -279,6 +428,17 @@
       "summaryZh": "读取机场 METAR 与 TAF 报告，比较当前航空天气状况。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "aviationweather.gov"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "aviationweather.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -298,6 +458,17 @@
       "summaryZh": "通过 Valet API 查询政策利率和美元兑加元汇率数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.bankofcanada.ca"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/bank-of-canada/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/bank-of-canada/。",
+      "hostSources": [
+        {
+          "host": "www.bankofcanada.ca",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -317,6 +488,17 @@
       "summaryZh": "读取企业分类页面、评分、认证信息与投诉数量。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.bbb.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.bbb.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -336,6 +518,17 @@
       "summaryZh": "通过 JSON API 查询单节经文，并比较支持的译本。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "bible-api.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "bible-api.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -355,7 +548,11 @@
       "summaryZh": "上游结账操作指南，不列入本站目录。",
       "listedFiles": [
         "checkout.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "bilbasen",
@@ -374,6 +571,17 @@
       "summaryZh": "搜索二手车信息，并读取搜索结果中的车辆数据。",
       "listedFiles": [
         "search.md"
+      ],
+      "hosts": [
+        "www.bilbasen.dk"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.bilbasen.dk",
+          "file": "search.md"
+        }
       ]
     },
     {
@@ -393,6 +601,17 @@
       "summaryZh": "浏览视频搜索、公开创作者页面，以及获授权账号的个人空间功能。",
       "listedFiles": [
         "navigation.md"
+      ],
+      "hosts": [
+        "www.bilibili.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.bilibili.com",
+          "file": "navigation.md"
+        }
       ]
     },
     {
@@ -412,6 +631,22 @@
       "summaryZh": "读取公开账号资料、作者动态、用户搜索结果和讨论串。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "bsky.app",
+        "public.api.bsky.app"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/bluesky/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/bluesky/。",
+      "hostSources": [
+        {
+          "host": "bsky.app",
+          "file": "scraping.md"
+        },
+        {
+          "host": "public.api.bsky.app",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -431,7 +666,11 @@
       "summaryZh": "指向上游航司结账指南的入口，不列入本站目录。",
       "listedFiles": [
         "frontier-checkout.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "booking-com",
@@ -450,6 +689,17 @@
       "summaryZh": "在浏览器中浏览住宿页面并查看酒店搜索结果。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.booking.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/booking-com/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/booking-com/。",
+      "hostSources": [
+        {
+          "host": "www.booking.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -472,7 +722,11 @@
       "summaryZh": "上游云浏览器生命周期客户端，与 AdsCrawl 独立，不在本站列出。",
       "listedFiles": [
         "cloud.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "camara-deputados",
@@ -491,6 +745,17 @@
       "summaryZh": "按主题查找巴西法案，查看立法进展和记名表决结果。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "dadosabertos.camara.leg.br"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/camara-deputados/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/camara-deputados/。",
+      "hostSources": [
+        {
+          "host": "dadosabertos.camara.leg.br",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -510,6 +775,17 @@
       "summaryZh": "从公开页面读取软件产品评论、评分与分类列表。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.capterra.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.capterra.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -529,6 +805,17 @@
       "summaryZh": "比较英国及邮编所在区域的电力碳强度预测。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.carbonintensity.org.uk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/carbon-intensity/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/carbon-intensity/。",
+      "hostSources": [
+        {
+          "host": "api.carbonintensity.org.uk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -548,6 +835,17 @@
       "summaryZh": "将美国街道地址转换为坐标及人口普查地理区域标识。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "geocoding.geo.census.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/census-geocoder/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/census-geocoder/。",
+      "hostSources": [
+        {
+          "host": "geocoding.geo.census.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -567,6 +865,17 @@
       "summaryZh": "了解用于生成脑形态测量标准化偏差估计的研究界面。",
       "listedFiles": [
         "generate-estimates.md"
+      ],
+      "hosts": [
+        "centilebrain.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "centilebrain.org",
+          "file": "generate-estimates.md"
+        }
       ]
     },
     {
@@ -586,6 +895,17 @@
       "summaryZh": "按日期或厂商筛选已知遭利用漏洞目录，并查看修复要求。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.cisa.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/cisa-kev/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/cisa-kev/。",
+      "hostSources": [
+        {
+          "host": "www.cisa.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -605,6 +925,17 @@
       "summaryZh": "查找开放获取的艺术品、作者信息、署名说明和图像下载链接。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "openaccess-api.clevelandart.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/cleveland-museum/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/cleveland-museum/。",
+      "hostSources": [
+        {
+          "host": "openaccess-api.clevelandart.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -624,6 +955,17 @@
       "summaryZh": "按疾病、地区和状态搜索临床研究，并读取单项研究记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "clinicaltrials.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/clinicaltrials-gov/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/clinicaltrials-gov/。",
+      "hostSources": [
+        {
+          "host": "clinicaltrials.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -643,6 +985,17 @@
       "summaryZh": "通过数据 API 查询加密货币标识、价格和市场元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.coingecko.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/coingecko/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/coingecko/。",
+      "hostSources": [
+        {
+          "host": "api.coingecko.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -662,6 +1015,17 @@
       "summaryZh": "读取加密货币列表、市场统计、历史价格和交易对数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "coinmarketcap.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "coinmarketcap.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -681,6 +1045,17 @@
       "summaryZh": "读取浏览器渲染的商品搜索结果，并从商品页面获取详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.costco.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.costco.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -700,6 +1075,17 @@
       "summaryZh": "查询产品召回、危险因素、受影响数量及公开补救措施。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.saferproducts.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/cpsc-recalls/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/cpsc-recalls/。",
+      "hostSources": [
+        {
+          "host": "www.saferproducts.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -719,6 +1105,22 @@
       "summaryZh": "通过地区和价格筛选，从服务端渲染的搜索页读取公开分类信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "sfbay.craigslist.org",
+        "chicago.craigslist.org"
+      ],
+      "hostNotes": "The source uses {city}.craigslist.org. The listed hosts are examples; read craigslist explicitly.",
+      "hostNotesZh": "上游使用 {city}.craigslist.org，所列域名是示例；需明确读取 craigslist 目录。",
+      "hostSources": [
+        {
+          "host": "sfbay.craigslist.org",
+          "file": "scraping.md"
+        },
+        {
+          "host": "chicago.craigslist.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -738,6 +1140,22 @@
       "summaryZh": "查询 Rust crate 版本、下载量、源码仓库及依赖该包的项目。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "crates.io",
+        "index.crates.io"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/crates-io/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/crates-io/。",
+      "hostSources": [
+        {
+          "host": "crates.io",
+          "file": "scraping.md"
+        },
+        {
+          "host": "index.crates.io",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -757,6 +1175,17 @@
       "summaryZh": "查询学术作品的 DOI 元数据、作者、期刊和引用记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.crossref.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/crossref/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/crossref/。",
+      "hostSources": [
+        {
+          "host": "api.crossref.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -776,6 +1205,17 @@
       "summaryZh": "浏览酒店搜索及房型详情页面，读取住宿与房价信息。",
       "listedFiles": [
         "hotels.md"
+      ],
+      "hosts": [
+        "hotels.ctrip.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/ctrip/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/ctrip/。",
+      "hostSources": [
+        {
+          "host": "hotels.ctrip.com",
+          "file": "hotels.md"
+        }
       ]
     },
     {
@@ -795,6 +1235,17 @@
       "summaryZh": "查找区分 Stripe 正式账号、测试模式和沙盒的指南。",
       "listedFiles": [
         "stripe.md"
+      ],
+      "hosts": [
+        "dashboard.stripe.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "dashboard.stripe.com",
+          "file": "stripe.md"
+        }
       ]
     },
     {
@@ -814,6 +1265,22 @@
       "summaryZh": "读取马来西亚燃油价格数据、天气预警和地方天气预报。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.gov.my",
+        "api.data.gov.my"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/data-gov-my/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/data-gov-my/。",
+      "hostSources": [
+        {
+          "host": "data.gov.my",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.data.gov.my",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -833,6 +1300,22 @@
       "summaryZh": "读取新加坡天气预报、区域观测和空气质量数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.gov.sg",
+        "api-open.data.gov.sg"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/data-gov-sg/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/data-gov-sg/。",
+      "hostSources": [
+        {
+          "host": "data.gov.sg",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api-open.data.gov.sg",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -852,6 +1335,27 @@
       "summaryZh": "比较协议与链的总锁仓量、历史序列和收益池数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "defillama.com",
+        "api.llama.fi",
+        "yields.llama.fi"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/defillama/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/defillama/。",
+      "hostSources": [
+        {
+          "host": "defillama.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.llama.fi",
+          "file": "scraping.md"
+        },
+        {
+          "host": "yields.llama.fi",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -871,6 +1375,17 @@
       "summaryZh": "按标签或作者查找开发者文章，读取正文和作者资料。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "dev.to"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/dev-to/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/dev-to/。",
+      "hostSources": [
+        {
+          "host": "dev.to",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -890,6 +1405,22 @@
       "summaryZh": "搜索交易对，查看代币交易对、新交易对和推广信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "dexscreener.com",
+        "api.dexscreener.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/dexscreener/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/dexscreener/。",
+      "hostSources": [
+        {
+          "host": "dexscreener.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.dexscreener.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -909,6 +1440,17 @@
       "summaryZh": "查询芬兰列车出发信息、计划与预计时间、站台及取消记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "rata.digitraffic.fi"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/digitraffic/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/digitraffic/。",
+      "hostSources": [
+        {
+          "host": "rata.digitraffic.fi",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -928,6 +1470,17 @@
       "summaryZh": "查询公开镜像仓库、标签、摘要、平台变体和下载大小。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "hub.docker.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/docker-hub/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/docker-hub/。",
+      "hostSources": [
+        {
+          "host": "hub.docker.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -947,6 +1500,17 @@
       "summaryZh": "查找在 Google Sheets 中输入和核验单元格值的指南。",
       "listedFiles": [
         "google-sheets.md"
+      ],
+      "hosts": [
+        "docs.google.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "docs.google.com",
+          "file": "google-sheets.md"
+        }
       ]
     },
     {
@@ -966,6 +1530,22 @@
       "summaryZh": "查询实体摘要、消歧信息和即时答案；该接口不提供通用网页搜索列表。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "duckduckgo.com",
+        "api.duckduckgo.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/duckduckgo/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/duckduckgo/。",
+      "hostSources": [
+        {
+          "host": "duckduckgo.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.duckduckgo.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -985,6 +1565,17 @@
       "summaryZh": "检查技术栈中软件版本的支持状态和生命周期结束日期。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "endoflife.date"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/endoflife-date/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/endoflife-date/。",
+      "hostSources": [
+        {
+          "host": "endoflife.date",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1004,6 +1595,17 @@
       "summaryZh": "按小时和报价区域比较丹麦日前电价。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.energidataservice.dk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/energi-data-service/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/energi-data-service/。",
+      "hostSources": [
+        {
+          "host": "api.energidataservice.dk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1023,6 +1625,17 @@
       "summaryZh": "查询挪威站点发车信息，并结合预计时间、延误和站台规划行程。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.entur.io"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/entur/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/entur/。",
+      "hostSources": [
+        {
+          "host": "api.entur.io",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1042,6 +1655,17 @@
       "summaryZh": "查询 CVE 被利用概率估计与百分位，辅助漏洞排查排序。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.first.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/epss/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/epss/。",
+      "hostSources": [
+        {
+          "host": "api.first.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1061,6 +1685,17 @@
       "summaryZh": "读取全会表决议题、结果、通过文本和欧洲议会议员资料。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.europarl.europa.eu"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/european-parliament/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/european-parliament/。",
+      "hostSources": [
+        {
+          "host": "data.europarl.europa.eu",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1080,6 +1715,17 @@
       "summaryZh": "比较欧洲各国失业率指标及相关统计序列。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "ec.europa.eu"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/eurostat/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/eurostat/。",
+      "hostSources": [
+        {
+          "host": "ec.europa.eu",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1099,6 +1745,17 @@
       "summaryZh": "读取公开活动列表，提取日期、场地、票务信息和活动元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.eventbrite.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.eventbrite.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1122,6 +1779,27 @@
         "api.md",
         "automation.md",
         "flights-search.md"
+      ],
+      "hosts": [
+        "www.expedia.mx",
+        "www.expedia.co.in",
+        "www.expedia.ca"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.expedia.mx",
+          "file": "api.md"
+        },
+        {
+          "host": "www.expedia.co.in",
+          "file": "automation.md"
+        },
+        {
+          "host": "www.expedia.ca",
+          "file": "flights-search.md"
+        }
       ]
     },
     {
@@ -1141,6 +1819,17 @@
       "summaryZh": "读取 FAA XML 数据源中的机场停飞、延误及关闭信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "nasstatus.faa.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/faa-nas-status/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/faa-nas-status/。",
+      "hostSources": [
+        {
+          "host": "nasstatus.faa.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1160,6 +1849,17 @@
       "summaryZh": "通过 FDIC API 查询银行保险状态、分支机构和倒闭记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.fdic.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/fdic-bankfind/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/fdic-bankfind/。",
+      "hostSources": [
+        {
+          "host": "api.fdic.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1179,6 +1879,17 @@
       "summaryZh": "通过官方 API 按发布日期查找机构文件。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.federalregister.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/federal-register/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/federal-register/。",
+      "hostSources": [
+        {
+          "host": "www.federalregister.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1198,7 +1909,11 @@
       "summaryZh": "读取已获授权的飞书文档，包括虚拟滚动正文、图片和文档链接。",
       "listedFiles": [
         "docx-scraping.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "Feishu document URLs use a tenant subdomain (*.feishu.cn). Read feishu/docx-scraping.md explicitly.",
+      "hostNotesZh": "飞书文档使用租户子域名（*.feishu.cn），需明确读取 feishu/docx-scraping.md。",
+      "hostSources": []
     },
     {
       "slug": "finviz",
@@ -1217,6 +1932,17 @@
       "summaryZh": "从页面 HTML 和内嵌 JSON 中提取股票基本面及预设筛选结果。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "finviz.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "finviz.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1236,6 +1962,17 @@
       "summaryZh": "在交互式浏览器会话中搜索和查看航班结果。",
       "listedFiles": [
         "flights-search.md"
+      ],
+      "hosts": [
+        "www.flighthub.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.flighthub.com",
+          "file": "flights-search.md"
+        }
       ]
     },
     {
@@ -1255,6 +1992,17 @@
       "summaryZh": "从浏览器页面读取机场航班看板及航班、飞机历史记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.flightradar24.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.flightradar24.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1274,6 +2022,17 @@
       "summaryZh": "使用 URL 筛选条件搜索商品，并查看商品及配送信息。",
       "listedFiles": [
         "shopping.md"
+      ],
+      "hosts": [
+        "www.flipkart.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.flipkart.com",
+          "file": "shopping.md"
+        }
       ]
     },
     {
@@ -1293,7 +2052,11 @@
       "summaryZh": "结账指南别名。",
       "listedFiles": [
         "checkout.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "fotmob",
@@ -1312,6 +2075,17 @@
       "summaryZh": "从页面内嵌数据中读取联赛积分榜、赛程和比赛统计。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.fotmob.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.fotmob.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1331,6 +2105,17 @@
       "summaryZh": "浏览网页编辑器，使用 DOM 控件和代码编辑器。",
       "listedFiles": [
         "editor.md"
+      ],
+      "hosts": [
+        "framer.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "framer.com",
+          "file": "editor.md"
+        }
       ]
     },
     {
@@ -1350,6 +2135,17 @@
       "summaryZh": "通过指定数据提供方的 API 获取欧洲央行货币参考汇率。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.frankfurter.dev"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/frankfurter/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/frankfurter/。",
+      "hostSources": [
+        {
+          "host": "api.frankfurter.dev",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1369,6 +2165,17 @@
       "summaryZh": "查询英语释义、音标、例句和发音链接。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.dictionaryapi.dev"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/free-dictionary/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/free-dictionary/。",
+      "hostSources": [
+        {
+          "host": "api.dictionaryapi.dev",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1388,7 +2195,11 @@
       "summaryZh": "结账与付款流程。",
       "listedFiles": [
         "checkout.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "gbif",
@@ -1407,6 +2218,17 @@
       "summaryZh": "通过公开 API 查询物种记录并汇总出现次数。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.gbif.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/gbif/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/gbif/。",
+      "hostSources": [
+        {
+          "host": "api.gbif.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1426,6 +2248,17 @@
       "summaryZh": "定位并编辑指定的 Spark Skill，再核对保存后的说明。",
       "listedFiles": [
         "spark-skills.md"
+      ],
+      "hosts": [
+        "gemini.google.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "gemini.google.com",
+          "file": "spark-skills.md"
+        }
       ]
     },
     {
@@ -1445,6 +2278,22 @@
       "summaryZh": "通过瑞士联邦地理门户 API 查询地址坐标和海拔。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api3.geo.admin.ch",
+        "www.geo.admin.ch"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/geo-admin-ch/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/geo-admin-ch/。",
+      "hostSources": [
+        {
+          "host": "api3.geo.admin.ch",
+          "file": "scraping.md"
+        },
+        {
+          "host": "www.geo.admin.ch",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1464,6 +2313,17 @@
       "summaryZh": "读取新西兰地震记录及受监测火山的警报等级。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.geonet.org.nz"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/geonet/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/geonet/。",
+      "hostSources": [
+        {
+          "host": "api.geonet.org.nz",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1484,6 +2344,22 @@
       "summaryZh": "使用 REST API 获取仓库数据，使用浏览器查看趋势页面。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "github.com",
+        "api.github.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/github/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/github/。",
+      "hostSources": [
+        {
+          "host": "github.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.github.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1503,6 +2379,17 @@
       "summaryZh": "查询法人机构识别编码、登记状态和企业关联关系。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.gleif.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/gleif/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/gleif/。",
+      "hostSources": [
+        {
+          "host": "api.gleif.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1520,7 +2407,11 @@
       "summaryZh": "邮件撰写与发送流程。",
       "listedFiles": [
         "compose.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "goodreads",
@@ -1539,6 +2430,22 @@
       "summaryZh": "从 HTML 和结构化页面数据中读取图书、作者、搜索及书单信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.goodreads.com",
+        "openlibrary.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/goodreads/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/goodreads/。",
+      "hostSources": [
+        {
+          "host": "www.goodreads.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "openlibrary.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1558,6 +2465,17 @@
       "summaryZh": "构建多城市航线的机票搜索链接，并核对浏览器中的结果。",
       "listedFiles": [
         "flights-multi-city.md"
+      ],
+      "hosts": [
+        "www.google.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.google.com",
+          "file": "flights-multi-city.md"
+        }
       ]
     },
     {
@@ -1577,6 +2495,17 @@
       "summaryZh": "从页面加载的数据中读取地点搜索结果和商家详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.google.com"
+      ],
+      "hostNotes": "Use the /maps path on www.google.com and read google-maps explicitly.",
+      "hostNotesZh": "使用 www.google.com 的 /maps 路径，并明确读取 google-maps 目录。",
+      "hostSources": [
+        {
+          "host": "www.google.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1596,6 +2525,17 @@
       "summaryZh": "从页面 HTML 中提取专利权利要求、引证及专利族记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "patents.google.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/google-patents/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/google-patents/。",
+      "hostSources": [
+        {
+          "host": "patents.google.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1615,6 +2555,17 @@
       "summaryZh": "从结构化页面数据中读取应用详情及开发者的首批应用列表。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "play.google.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/google-play/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/google-play/。",
+      "hostSources": [
+        {
+          "host": "play.google.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1634,6 +2585,17 @@
       "summaryZh": "输入并核对单元格值，留意自动补全带来的变化。",
       "listedFiles": [
         "writing-cells.md"
+      ],
+      "hosts": [
+        "docs.google.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/google-sheets/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/google-sheets/。",
+      "hostSources": [
+        {
+          "host": "docs.google.com",
+          "file": "writing-cells.md"
+        }
       ]
     },
     {
@@ -1653,6 +2615,17 @@
       "summaryZh": "通过 RSS 和页面内嵌数据读取各地区的热门搜索。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "trends.google.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/google-trends/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/google-trends/。",
+      "hostSources": [
+        {
+          "host": "trends.google.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1672,6 +2645,17 @@
       "summaryZh": "搜索联邦资助机会，并查看申请资格和资助详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.grants.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/grants-gov/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/grants-gov/。",
+      "hostSources": [
+        {
+          "host": "api.grants.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1691,6 +2675,17 @@
       "summaryZh": "通过 HTTP 和 API 读取首页文章、搜索结果及评论树。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "news.ycombinator.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/hackernews/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/hackernews/。",
+      "hostSources": [
+        {
+          "host": "news.ycombinator.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1710,6 +2705,17 @@
       "summaryZh": "查看商品分类、规格及门店供应情况。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.homedepot.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/home-depot/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/home-depot/。",
+      "hostSources": [
+        {
+          "host": "www.homedepot.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1729,7 +2735,11 @@
       "summaryZh": "查看和编辑现有私有应用的 Webhook 订阅。",
       "listedFiles": [
         "private-app-webhooks.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "The source uses app-<region>.hubspot.com (na1, na2 or eu1). Read the hubspot folder explicitly.",
+      "hostNotesZh": "上游使用 app-<region>.hubspot.com（如 na1、na2 或 eu1），需明确读取 hubspot 目录。",
+      "hostSources": []
     },
     {
       "slug": "huggingface",
@@ -1748,6 +2758,17 @@
       "summaryZh": "通过 Hub API 查找模型和数据集，并读取仓库元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "huggingface.co"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "huggingface.co",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1767,6 +2788,17 @@
       "summaryZh": "使用 NLM 术语检索服务查询诊断编码名称。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "clinicaltables.nlm.nih.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/icd-10-cm/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/icd-10-cm/。",
+      "hostSources": [
+        {
+          "host": "clinicaltables.nlm.nih.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1786,7 +2818,11 @@
       "summaryZh": "读取准确的商品标签、包装标识和商品生命周期信息。",
       "listedFiles": [
         "product-labels.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "The pinned guide gives relative product paths without a hostname. Confirm the current site and read iherb/product-labels.md.",
+      "hostNotesZh": "固定版本指南仅提供商品相对路径，未明确域名；先确认当前站点，再读取 iherb/product-labels.md。",
+      "hostSources": []
     },
     {
       "slug": "imdb",
@@ -1805,6 +2841,17 @@
       "summaryZh": "利用稳定的作品 ID 读取电影榜单、搜索结果和相关作品列表。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.imdb.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.imdb.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1824,6 +2871,17 @@
       "summaryZh": "读取游戏列表、详情页和分类 RSS 数据源。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "itch.io"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/itch-io/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/itch-io/。",
+      "hostSources": [
+        {
+          "host": "itch.io",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1843,7 +2901,11 @@
       "summaryZh": "结账与付款流程。",
       "listedFiles": [
         "checkout.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "kmb",
@@ -1862,6 +2924,17 @@
       "summaryZh": "通过开放交通 API 查找香港巴士站及预计到站时间。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.etabus.gov.hk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/kmb/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/kmb/。",
+      "hostSources": [
+        {
+          "host": "data.etabus.gov.hk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1881,6 +2954,17 @@
       "summaryZh": "检索数字馆藏，读取条目元数据、图片链接和权利说明。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "tile.loc.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/library-of-congress/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/library-of-congress/。",
+      "hostSources": [
+        {
+          "host": "tile.loc.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1900,6 +2984,17 @@
       "summaryZh": "从页面数据中读取每日国际象棋谜题、原始棋局和解答。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "lichess.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "lichess.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1921,6 +3016,17 @@
       "listedFiles": [
         "folder-enumeration.md",
         "read-recording.md"
+      ],
+      "hosts": [
+        "www.loom.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.loom.com",
+          "file": "folder-enumeration.md"
+        }
       ]
     },
     {
@@ -1940,6 +3046,22 @@
       "summaryZh": "了解账户币种的处理方式，并核对 Print API 报价的币种。",
       "listedFiles": [
         "account-currency.md"
+      ],
+      "hosts": [
+        "help.lulu.com",
+        "developers.lulu.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/lulu/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/lulu/。",
+      "hostSources": [
+        {
+          "host": "help.lulu.com",
+          "file": "account-currency.md"
+        },
+        {
+          "host": "developers.lulu.com",
+          "file": "account-currency.md"
+        }
       ]
     },
     {
@@ -1959,6 +3081,17 @@
       "summaryZh": "按坐标查询地质图单元、岩石描述和资料来源。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "macrostrat.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "macrostrat.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -1978,6 +3111,17 @@
       "summaryZh": "在已登录的会话中浏览 Agent 任务，查看进度和结果。",
       "listedFiles": [
         "tasks.md"
+      ],
+      "hosts": [
+        "manus.im"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "manus.im",
+          "file": "tasks.md"
+        }
       ]
     },
     {
@@ -1997,6 +3141,17 @@
       "summaryZh": "通过官方 XML 服务查找健康主题摘要及原始页面链接。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "wsearch.nlm.nih.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/medlineplus/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/medlineplus/。",
+      "hostSources": [
+        {
+          "host": "wsearch.nlm.nih.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2016,6 +3171,17 @@
       "summaryZh": "读取交易平台的搜索结果、商品状况、价格和卖家信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.mercari.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.mercari.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2035,6 +3201,17 @@
       "summaryZh": "在网页编辑器中渲染图表，并验证语法是否可解析。",
       "listedFiles": [
         "render.md"
+      ],
+      "hosts": [
+        "mermaid.live"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "mermaid.live",
+          "file": "render.md"
+        }
       ]
     },
     {
@@ -2054,6 +3231,17 @@
       "summaryZh": "通过博物馆 API 查询馆藏作品及展厅位置。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "collectionapi.metmuseum.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/met-museum/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/met-museum/。",
+      "hostSources": [
+        {
+          "host": "collectionapi.metmuseum.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2073,6 +3261,17 @@
       "summaryZh": "查看自定义域名验证、DNS 设置及邮件认证控件。",
       "listedFiles": [
         "domain-setup.md"
+      ],
+      "hosts": [
+        "admin.cloud.microsoft"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/microsoft-365/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/microsoft-365/。",
+      "hostSources": [
+        {
+          "host": "admin.cloud.microsoft",
+          "file": "domain-setup.md"
+        }
       ]
     },
     {
@@ -2092,6 +3291,17 @@
       "summaryZh": "通过音乐元数据 API 查询艺人、录音和发行信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "musicbrainz.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "musicbrainz.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2111,6 +3321,17 @@
       "summaryZh": "在 Advanced DNS 界面中定位和编辑 DNS 记录。",
       "listedFiles": [
         "advanced-dns.md"
+      ],
+      "hosts": [
+        "ap.www.namecheap.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/namecheap/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/namecheap/。",
+      "hostSources": [
+        {
+          "host": "ap.www.namecheap.com",
+          "file": "advanced-dns.md"
+        }
       ]
     },
     {
@@ -2130,6 +3351,17 @@
       "summaryZh": "通过 NASA API 获取太空和影像数据集。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.nasa.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/nasa/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/nasa/。",
+      "hostSources": [
+        {
+          "host": "api.nasa.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2149,6 +3381,17 @@
       "summaryZh": "通过官方 API 解读车辆识别号码并查询召回及投诉记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.nhtsa.gov"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.nhtsa.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2168,6 +3411,17 @@
       "summaryZh": "通过 CO-OPS API 查找观测站并读取潮汐预测。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.tidesandcurrents.noaa.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/noaa/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/noaa/。",
+      "hostSources": [
+        {
+          "host": "api.tidesandcurrents.noaa.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2187,6 +3441,17 @@
       "summaryZh": "从 NOAA 数据源读取空间天气等级、地磁指数及预报。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "services.swpc.noaa.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/noaa-space-weather/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/noaa-space-weather/。",
+      "hostSources": [
+        {
+          "host": "services.swpc.noaa.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2206,6 +3471,17 @@
       "summaryZh": "通过官方 API 查询获奖者、获奖理由及奖项详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.nobelprize.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/nobel-prize/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/nobel-prize/。",
+      "hostSources": [
+        {
+          "host": "www.nobelprize.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2225,6 +3501,17 @@
       "summaryZh": "查询美国医疗服务提供方的身份、分类和执业地址。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "npiregistry.cms.hhs.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/npi-registry/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/npi-registry/。",
+      "hostSources": [
+        {
+          "host": "npiregistry.cms.hhs.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2244,6 +3531,22 @@
       "summaryZh": "读取 CVE 记录、严重程度评分、受影响产品和参考资料。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "nvd.nist.gov",
+        "services.nvd.nist.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/nvd/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/nvd/。",
+      "hostSources": [
+        {
+          "host": "nvd.nist.gov",
+          "file": "scraping.md"
+        },
+        {
+          "host": "services.nvd.nist.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2263,6 +3566,17 @@
       "summaryZh": "通过 SODA 查询餐厅检查和 311 服务请求数据集。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.cityofnewyork.us"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/nyc-open-data/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/nyc-open-data/。",
+      "hostSources": [
+        {
+          "host": "data.cityofnewyork.us",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2282,6 +3596,17 @@
       "summaryZh": "获取公开的营养素资料页，保留参考资料和更新日期。",
       "listedFiles": [
         "fact-sheets.md"
+      ],
+      "hosts": [
+        "ods.od.nih.gov"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "ods.od.nih.gov",
+          "file": "fact-sheets.md"
+        }
       ]
     },
     {
@@ -2301,6 +3626,17 @@
       "summaryZh": "通过官方 SDMX API 获取各国经济指标。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "sdmx.oecd.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/oecd/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/oecd/。",
+      "hostSources": [
+        {
+          "host": "sdmx.oecd.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2320,6 +3656,17 @@
       "summaryZh": "通过 HTTP API 搜索图书并获取作品和版本记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "openlibrary.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/open-library/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/open-library/。",
+      "hostSources": [
+        {
+          "host": "openlibrary.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2339,6 +3686,17 @@
       "summaryZh": "通过 JSON API 按分类和难度获取知识问答题目。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "opentdb.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/open-trivia/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/open-trivia/。",
+      "hostSources": [
+        {
+          "host": "opentdb.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2358,6 +3716,17 @@
       "summaryZh": "通过 REST API 检索学术作品、作者、机构和主题。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.openalex.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/openalex/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/openalex/。",
+      "hostSources": [
+        {
+          "host": "api.openalex.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2377,6 +3746,17 @@
       "summaryZh": "查询食品召回记录，查看商品、召回原因和分类。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.fda.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/openfda/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/openfda/。",
+      "hostSources": [
+        {
+          "host": "api.fda.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2396,6 +3776,17 @@
       "summaryZh": "按地点查找灾害声明及相关援助项目。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.fema.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/openfema/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/openfema/。",
+      "hostSources": [
+        {
+          "host": "www.fema.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2415,6 +3806,27 @@
       "summaryZh": "使用 Nominatim 查询地理编码，使用 Overpass 进行空间查询。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "nominatim.openstreetmap.org",
+        "overpass-api.de",
+        "overpass.openstreetmap.fr"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/openstreetmap/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/openstreetmap/。",
+      "hostSources": [
+        {
+          "host": "nominatim.openstreetmap.org",
+          "file": "scraping.md"
+        },
+        {
+          "host": "overpass-api.de",
+          "file": "scraping.md"
+        },
+        {
+          "host": "overpass.openstreetmap.fr",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2434,6 +3846,17 @@
       "summaryZh": "查询指定版本的软件包是否存在已知漏洞及对应修复版本。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.osv.dev"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/osv/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/osv/。",
+      "hostSources": [
+        {
+          "host": "api.osv.dev",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2453,6 +3876,17 @@
       "summaryZh": "通过公开数据接口获取图表数据及引用元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "ourworldindata.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "ourworldindata.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2470,7 +3904,11 @@
       "summaryZh": "邮件撰写与发送流程。",
       "listedFiles": [
         "webmail-compose.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "package-registries",
@@ -2489,6 +3927,32 @@
       "summaryZh": "通过软件包仓库 API 读取包元数据和下载统计。",
       "listedFiles": [
         "npm-pypi.md"
+      ],
+      "hosts": [
+        "registry.npmjs.org",
+        "api.npmjs.org",
+        "pypi.org",
+        "pypistats.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/package-registries/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/package-registries/。",
+      "hostSources": [
+        {
+          "host": "registry.npmjs.org",
+          "file": "npm-pypi.md"
+        },
+        {
+          "host": "api.npmjs.org",
+          "file": "npm-pypi.md"
+        },
+        {
+          "host": "pypi.org",
+          "file": "npm-pypi.md"
+        },
+        {
+          "host": "pypistats.org",
+          "file": "npm-pypi.md"
+        }
       ]
     },
     {
@@ -2508,6 +3972,17 @@
       "summaryZh": "按车辆识别号码查询对应的原厂配件及图解参考。",
       "listedFiles": [
         "vin-lookup.md"
+      ],
+      "hosts": [
+        "partsouq.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "partsouq.com",
+          "file": "vin-lookup.md"
+        }
       ]
     },
     {
@@ -2527,6 +4002,17 @@
       "summaryZh": "读取德国水道测站的水位及近期测量趋势。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.pegelonline.wsv.de"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.pegelonline.wsv.de",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2546,6 +4032,17 @@
       "summaryZh": "在控制台中查看 Agent 任务运行、进度及生成的文件。",
       "listedFiles": [
         "computer.md"
+      ],
+      "hosts": [
+        "www.perplexity.ai"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.perplexity.ai",
+          "file": "computer.md"
+        }
       ]
     },
     {
@@ -2565,6 +4062,17 @@
       "summaryZh": "通过 REST API 查询宝可梦属性、能力和进化链。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "pokeapi.co"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "pokeapi.co",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2584,6 +4092,17 @@
       "summaryZh": "按地点和月份获取已公开的街道级犯罪数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.police.uk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/police-uk/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/police-uk/。",
+      "hostSources": [
+        {
+          "host": "data.police.uk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2603,6 +4122,17 @@
       "summaryZh": "通过公开 Gamma API 读取市场元数据、结果选项和价格。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "polymarket.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "polymarket.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2622,6 +4152,17 @@
       "summaryZh": "从 HTML 和内嵌商品数据中读取品牌及分类商品列表。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "poshmark.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "poshmark.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2641,6 +4182,17 @@
       "summaryZh": "浏览产品列表，并从网页界面中提取详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.producthunt.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.producthunt.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2660,6 +4212,17 @@
       "summaryZh": "通过 NCBI API 检索生物医学文献，获取引用信息和摘要。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "pubmed.ncbi.nlm.nih.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2679,6 +4242,17 @@
       "summaryZh": "通过报告界面中的控件，将已保存的自定义报告导出为 PDF。",
       "listedFiles": [
         "report-export.md"
+      ],
+      "hosts": [
+        "qbo.intuit.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "qbo.intuit.com",
+          "file": "report-export.md"
+        }
       ]
     },
     {
@@ -2698,6 +4272,17 @@
       "summaryZh": "通过 JSON 接口读取公开帖子，或在浏览器中读取已获授权的内容。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.reddit.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.reddit.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2717,6 +4302,17 @@
       "summaryZh": "从搜索页面和页面数据中读取房产列表及详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.redfin.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.redfin.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2736,6 +4332,17 @@
       "summaryZh": "查询国家名称、代码、地区、货币及相关元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "restcountries.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/rest-countries/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/rest-countries/。",
+      "hostSources": [
+        {
+          "host": "restcountries.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2755,6 +4362,17 @@
       "summaryZh": "通过搜索页面数据和地点查询读取待售及出租房源。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "los.rightmove.co.uk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/rightmove/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/rightmove/。",
+      "hostSources": [
+        {
+          "host": "los.rightmove.co.uk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2774,6 +4392,17 @@
       "summaryZh": "查询 Ruby Gem 版本、下载量、许可证和反向依赖。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "rubygems.org"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "rubygems.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2793,6 +4422,17 @@
       "summaryZh": "规范化药品名称，获取术语标识和相关产品名称。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "rxnav.nlm.nih.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/rxnorm/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/rxnorm/。",
+      "hostSources": [
+        {
+          "host": "rxnav.nlm.nih.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2809,7 +4449,11 @@
       "category": "workplace",
       "approach": "exclude",
       "summaryZh": "上游目录为空。",
-      "listedFiles": []
+      "listedFiles": [],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "scryfall",
@@ -2828,6 +4472,17 @@
       "summaryZh": "通过官方 API 搜索集换式卡牌，读取印次和价格数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "scryfall.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "scryfall.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2847,6 +4502,17 @@
       "summaryZh": "通过 SEC 接口查找公司申报文件和结构化财务数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.sec.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/sec-edgar/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/sec-edgar/。",
+      "hostSources": [
+        {
+          "host": "www.sec.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2874,6 +4540,17 @@
         "forms-app.md",
         "knowledge-base.md",
         "polaris-inputs.md"
+      ],
+      "hosts": [
+        "admin.shopify.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/shopify-admin/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/shopify-admin/。",
+      "hostSources": [
+        {
+          "host": "admin.shopify.com",
+          "file": "README.md"
+        }
       ]
     },
     {
@@ -2893,6 +4570,52 @@
       "summaryZh": "通过店铺 JSON 接口读取公开商品目录及款式信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.allbirds.com",
+        "colourpop.com",
+        "www.deathwishcoffee.com",
+        "www.tentree.com",
+        "kith.com",
+        "shop.ruggable.com",
+        "www.gymshark.com",
+        "www.fashionnova.com"
+      ],
+      "hostNotes": "These are example stores named in the source, not a complete list. Use the actual store domain and read shopify-storefronts explicitly.",
+      "hostNotesZh": "这些是上游列举的示例商店，并非完整列表。使用实际商店域名，并明确读取 shopify-storefronts 目录。",
+      "hostSources": [
+        {
+          "host": "www.allbirds.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "colourpop.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "www.deathwishcoffee.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "www.tentree.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "kith.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "shop.ruggable.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "www.gymshark.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "www.fashionnova.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2912,6 +4635,22 @@
       "summaryZh": "下载用户指定且当前工作区会话有权访问的共享文件。",
       "listedFiles": [
         "files.md"
+      ],
+      "hosts": [
+        "app.slack.com",
+        "files.slack.com"
+      ],
+      "hostNotes": "Workspaces also use <workspace>.slack.com; hostname discovery may select the workspace name or app. Read slack/files.md explicitly.",
+      "hostNotesZh": "工作区也使用 <workspace>.slack.com；自动发现可能匹配工作区名称或 app，需明确读取 slack/files.md。",
+      "hostSources": [
+        {
+          "host": "app.slack.com",
+          "file": "files.md"
+        },
+        {
+          "host": "files.slack.com",
+          "file": "files.md"
+        }
       ]
     },
     {
@@ -2931,6 +4670,22 @@
       "summaryZh": "通过只读 API 获取梦幻体育联赛阵容、对阵和热门球员。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.sleeper.app",
+        "sleeper.app"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/sleeper/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/sleeper/。",
+      "hostSources": [
+        {
+          "host": "api.sleeper.app",
+          "file": "scraping.md"
+        },
+        {
+          "host": "sleeper.app",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2946,7 +4701,11 @@
       "category": "workplace",
       "approach": "exclude",
       "summaryZh": "邮箱连接和预热流程。",
-      "listedFiles": []
+      "listedFiles": [],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "smhi",
@@ -2965,6 +4724,17 @@
       "summaryZh": "读取瑞典地点天气预报、观测数据和有效天气警报。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "opendata-download-metfcst.smhi.se"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/smhi/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/smhi/。",
+      "hostSources": [
+        {
+          "host": "opendata-download-metfcst.smhi.se",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -2984,6 +4754,17 @@
       "summaryZh": "查看页面加载的球员统计、比赛事件和阵容。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.sofascore.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.sofascore.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3000,7 +4781,11 @@
       "category": "shopping",
       "approach": "exclude",
       "summaryZh": "上游目录为空。",
-      "listedFiles": []
+      "listedFiles": [],
+      "hosts": [],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": []
     },
     {
       "slug": "statistics-denmark",
@@ -3019,6 +4804,17 @@
       "summaryZh": "查找统计表并获取人口或其他指标数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.statbank.dk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/statistics-denmark/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/statistics-denmark/。",
+      "hostSources": [
+        {
+          "host": "api.statbank.dk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3038,6 +4834,17 @@
       "summaryZh": "通过 PxWebApi 搜索统计表并获取最新可用时期的数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "data.ssb.no"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/statistics-norway/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/statistics-norway/。",
+      "hostSources": [
+        {
+          "host": "data.ssb.no",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3057,6 +4864,17 @@
       "summaryZh": "通过 PxWebApi 查找统计表，获取指定变量和时期的数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "statistikdatabasen.scb.se"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/statistics-sweden/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/statistics-sweden/。",
+      "hostSources": [
+        {
+          "host": "statistikdatabasen.scb.se",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3076,6 +4894,17 @@
       "summaryZh": "通过商店数据接口读取游戏详情和地区价格信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "store.steampowered.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/steam/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/steam/。",
+      "hostSources": [
+        {
+          "host": "store.steampowered.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3095,6 +4924,17 @@
       "summaryZh": "在配置测试资源前，区分账户 Test mode 和独立沙盒。",
       "listedFiles": [
         "account-sandboxes.md"
+      ],
+      "hosts": [
+        "dashboard.stripe.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/stripe/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/stripe/。",
+      "hostSources": [
+        {
+          "host": "dashboard.stripe.com",
+          "file": "account-sandboxes.md"
+        }
       ]
     },
     {
@@ -3114,6 +4954,27 @@
       "summaryZh": "读取公开出版内容、可用预览和 RSS 元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "simonwillison.substack.com",
+        "www.slowboring.com",
+        "unchartedterritories.tomaspueyo.com"
+      ],
+      "hostNotes": "Publications use their own subdomain or custom domain. The hosts listed are source examples; read substack explicitly.",
+      "hostNotesZh": "刊物使用各自子域名或自定义域名。这里列出的是上游示例，需明确读取 substack 目录。",
+      "hostSources": [
+        {
+          "host": "simonwillison.substack.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "www.slowboring.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "unchartedterritories.tomaspueyo.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3133,7 +4994,11 @@
       "summaryZh": "浏览 SQL 编辑器，核对项目身份和权限。",
       "listedFiles": [
         "dashboard.md"
-      ]
+      ],
+      "hosts": [],
+      "hostNotes": "The pinned guide uses relative dashboard paths without a hostname. Confirm the project and read supabase/dashboard.md.",
+      "hostNotesZh": "固定版本指南使用控制台相对路径，未明确域名；先核对项目，再读取 supabase/dashboard.md。",
+      "hostSources": []
     },
     {
       "slug": "swapi",
@@ -3152,6 +5017,17 @@
       "summaryZh": "通过 REST API 查询星球大战角色、星舰及关联记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "swapi.dev"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "swapi.dev",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3171,6 +5047,17 @@
       "summaryZh": "查找车站，读取列车接续、站台、延误和换乘信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "transport.opendata.ch"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/swiss-transport/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/swiss-transport/。",
+      "hostSources": [
+        {
+          "host": "transport.opendata.ch",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3194,6 +5081,17 @@
         "agents.md",
         "auth.md",
         "tasks.md"
+      ],
+      "hosts": [
+        "tasksquad.ai"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/tasksquad-ai/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/tasksquad-ai/。",
+      "hostSources": [
+        {
+          "host": "tasksquad.ai",
+          "file": "agents.md"
+        }
       ]
     },
     {
@@ -3213,6 +5111,17 @@
       "summaryZh": "读取页面加载的卡牌搜索结果、市场价格和商品详情。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.tcgplayer.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.tcgplayer.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3232,6 +5141,17 @@
       "summaryZh": "搜索欧盟招标公告，查看采购方、截止日期和原始链接。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.ted.europa.eu"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/ted-tenders/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/ted-tenders/。",
+      "hostSources": [
+        {
+          "host": "api.ted.europa.eu",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3251,6 +5171,17 @@
       "summaryZh": "通过 Unified API 读取伦敦地铁线路状态和车站到站预测。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.tfl.gov.uk"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/tfl/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/tfl/。",
+      "hostSources": [
+        {
+          "host": "api.tfl.gov.uk",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3270,6 +5201,17 @@
       "summaryZh": "从 JSON 读取商品价格，并在页面中核对供应情况。",
       "listedFiles": [
         "pricing.md"
+      ],
+      "hosts": [
+        "thetechgeeks.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "thetechgeeks.com",
+          "file": "pricing.md"
+        }
       ]
     },
     {
@@ -3289,6 +5231,17 @@
       "summaryZh": "查看页面中的商品成分、标识和生命周期公告。",
       "listedFiles": [
         "product-labels.md"
+      ],
+      "hosts": [
+        "thorne.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "thorne.com",
+          "file": "product-labels.md"
+        }
       ]
     },
     {
@@ -3308,6 +5261,17 @@
       "summaryZh": "读取活动列表、日期和场馆，通过页面控件查看更多结果。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.ticketmaster.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.ticketmaster.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3327,6 +5291,17 @@
       "summaryZh": "通过官方 API 获取公共债务、汇率和利率数据集。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "fiscaldata.treasury.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/treasury-fiscal-data/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/treasury-fiscal-data/。",
+      "hostSources": [
+        {
+          "host": "fiscaldata.treasury.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3346,6 +5321,17 @@
       "summaryZh": "读取已登录工作区会话可访问的看板、列表和卡片。",
       "listedFiles": [
         "boards-and-lists.md"
+      ],
+      "hosts": [
+        "trello.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "trello.com",
+          "file": "boards-and-lists.md"
+        }
       ]
     },
     {
@@ -3365,6 +5351,17 @@
       "summaryZh": "从页面内嵌数据中读取出售及出租房源和主要房产信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.trulia.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.trulia.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3384,6 +5381,17 @@
       "summaryZh": "搜索节目，获取剧集列表、播出时间和演员信息。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.tvmaze.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.tvmaze.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3403,6 +5411,17 @@
       "summaryZh": "按分类读取直播频道列表，并查看频道资料。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.twitch.tv"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.twitch.tv",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3422,6 +5441,17 @@
       "summaryZh": "查找已审阅的蛋白质记录，获取登录号、序列和功能元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "rest.uniprot.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/uniprot/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/uniprot/。",
+      "hostSources": [
+        {
+          "host": "rest.uniprot.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3441,6 +5471,17 @@
       "summaryZh": "读取公开职位、预算、技能要求和可用的客户元数据。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.upwork.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.upwork.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3460,6 +5501,17 @@
       "summaryZh": "按地点和时间查询地震，或读取实时 GeoJSON 数据源。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "earthquake.usgs.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/usgs-earthquake/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/usgs-earthquake/。",
+      "hostSources": [
+        {
+          "host": "earthquake.usgs.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3479,6 +5531,17 @@
       "summaryZh": "查询指定坐标或沿线路径点的地面海拔。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "epqs.nationalmap.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/usgs-elevation/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/usgs-elevation/。",
+      "hostSources": [
+        {
+          "host": "epqs.nationalmap.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3502,6 +5565,17 @@
         "archive-and-audit.md",
         "observability.md",
         "vercel.md"
+      ],
+      "hosts": [
+        "vercel.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "vercel.com",
+          "file": "archive-and-audit.md"
+        }
       ]
     },
     {
@@ -3521,6 +5595,17 @@
       "summaryZh": "通过 CDX API 查找网页归档记录并获取快照。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "web.archive.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/wayback-machine/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/wayback-machine/。",
+      "hostSources": [
+        {
+          "host": "web.archive.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3540,6 +5625,37 @@
       "summaryZh": "通过 HTTP 天气服务获取当前天气和预报。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "wttr.in",
+        "geocoding-api.open-meteo.com",
+        "api.open-meteo.com",
+        "archive-api.open-meteo.com",
+        "api.weather.gov"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/weather/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/weather/。",
+      "hostSources": [
+        {
+          "host": "wttr.in",
+          "file": "scraping.md"
+        },
+        {
+          "host": "geocoding-api.open-meteo.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.open-meteo.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "archive-api.open-meteo.com",
+          "file": "scraping.md"
+        },
+        {
+          "host": "api.weather.gov",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3559,6 +5675,17 @@
       "summaryZh": "从浏览器页面读取酒店列表、房型和显示的价格方案。",
       "listedFiles": [
         "hotels.md"
+      ],
+      "hosts": [
+        "www.bestwehotel.com"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/wehotel/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/wehotel/。",
+      "hostSources": [
+        {
+          "host": "www.bestwehotel.com",
+          "file": "hotels.md"
+        }
       ]
     },
     {
@@ -3578,6 +5705,17 @@
       "summaryZh": "读取初创企业职位、公司资料和企业文化页面。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "wellfound.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "wellfound.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3597,6 +5735,17 @@
       "summaryZh": "在已获授权的会话中浏览图书发现、详情和阅读页面。",
       "listedFiles": [
         "read.md"
+      ],
+      "hosts": [
+        "weread.qq.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "weread.qq.com",
+          "file": "read.md"
+        }
       ]
     },
     {
@@ -3616,6 +5765,22 @@
       "summaryZh": "通过页面和官方 API 查询实体、声明及关联标识。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.wikidata.org",
+        "query.wikidata.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/wikidata/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/wikidata/。",
+      "hostSources": [
+        {
+          "host": "www.wikidata.org",
+          "file": "scraping.md"
+        },
+        {
+          "host": "query.wikidata.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3635,6 +5800,17 @@
       "summaryZh": "读取文章正文、信息框和章节，并核对重定向及消歧义情况。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "en.wikipedia.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/wikipedia/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/wikipedia/。",
+      "hostSources": [
+        {
+          "host": "en.wikipedia.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3654,6 +5830,17 @@
       "summaryZh": "通过开放数据 API 获取各国指标和时间序列。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "api.worldbank.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/world-bank/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/world-bank/。",
+      "hostSources": [
+        {
+          "host": "api.worldbank.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3673,6 +5860,17 @@
       "summaryZh": "解析海洋物种名称，获取分类和分布记录。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.marinespecies.org"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/worms/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/worms/。",
+      "hostSources": [
+        {
+          "host": "www.marinespecies.org",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3693,6 +5891,17 @@
       "summaryZh": "从公开帖子和文章卡片中查找文章的原始来源。",
       "listedFiles": [
         "article-source-recovery.md"
+      ],
+      "hosts": [
+        "x.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "x.com",
+          "file": "article-source-recovery.md"
+        }
       ]
     },
     {
@@ -3712,6 +5921,17 @@
       "summaryZh": "浏览桌面端搜索结果，查看搜索和排序控件。",
       "listedFiles": [
         "scraping.md"
+      ],
+      "hosts": [
+        "www.xiaohongshu.com"
+      ],
+      "hostNotes": "",
+      "hostNotesZh": "",
+      "hostSources": [
+        {
+          "host": "www.xiaohongshu.com",
+          "file": "scraping.md"
+        }
       ]
     },
     {
@@ -3733,8 +5953,25 @@
       "listedFiles": [
         "playback.md",
         "scraping.md"
+      ],
+      "hosts": [
+        "www.youtube.com",
+        "youtu.be"
+      ],
+      "hostNotes": "Hostname discovery may select another folder. Read domain-skills/youtube/ explicitly.",
+      "hostNotesZh": "主机名自动发现可能匹配其他目录，需明确读取 domain-skills/youtube/。",
+      "hostSources": [
+        {
+          "host": "www.youtube.com",
+          "file": "playback.md"
+        },
+        {
+          "host": "youtu.be",
+          "file": "scraping.md"
+        }
       ]
     }
   ],
-  "summaryReviewedAt": "2026-12-06"
+  "summaryReviewedAt": "2026-12-06",
+  "hostsReviewedAt": "2026-12-07"
 }
