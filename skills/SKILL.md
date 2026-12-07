@@ -80,9 +80,9 @@ Reference: [Remote CDP with Harness](references/remote-cdp-with-harness.md), htt
 
 ## Cloud Browser (saved profile)
 
-Use a Cloud Browser when the task needs saved cookies, fingerprint, or routing. Create/update the profile first; `POST /cloud-browsers/{id}/start` with `{}` uses saved settings. Starting requires a paid plan. `includeCdp` defaults to true. When `runtime.status` is `running`, `runtime.cdpBaseUrl` is already a `wss://...` URL and can be written privately to `BU_CDP_WS`. Up to four CDP connections share one session. `POST /cloud-browsers/launch` is removed and returns 410.
+Use a Cloud Browser when the task needs saved cookies, fingerprint, or routing. Create/update the profile first; `POST /cloud-browsers/{id}/start` with `{}` uses saved settings. Free includes one running Cloud Browser; starting requires sufficient credits and an available Cloud slot. `includeCdp` defaults to true. When `runtime.status` is `running`, `runtime.cdpBaseUrl` is already a `wss://...` URL and can be written privately to `BU_CDP_WS`. Up to four CDP connections share one session. `POST /cloud-browsers/launch` is removed and returns 410.
 
-Stop with `POST /cloud-browsers/{id}/stop` and poll until `runtime.status` is `stopped`. Billing is 1 credit per started minute until the first accepted stop. Closing Live or disconnecting CDP is not stop. The [`adscrawl-browser` lifecycle helper](https://github.com/AdsCrawl/skills) starts and stops profiles but does not print signed URLs; retrieve `runtime.cdpBaseUrl` through the documented API and keep it private.
+Stop with `POST /cloud-browsers/{id}/stop` and poll until `runtime.status` is `stopped`. Billing is 20 credits per started minute from readiness until stop and resource release. Closing Live or disconnecting CDP is not stop. The [`adscrawl-browser` lifecycle helper](https://github.com/AdsCrawl/skills) starts and stops profiles but does not print signed URLs; retrieve `runtime.cdpBaseUrl` through the documented API and keep it private.
 
 A temporary Remote CDP session does not inherit Cloud Browser cookies.
 
@@ -106,7 +106,7 @@ Do not assume Browser Use Cloud captcha solving applies to AdsCrawl sessions.
 
 ## Billing and failures
 
-AdsCrawl credits apply as soon as a billable session is accepted. Remote CDP unit price was not listed in the credits table as of 4 December 2026; check Billing & Usage and current docs. Do not invent a unit price. `POST /html` with JSON extraction costs 5 credits; other HTML outputs, `/screenshot`, and `/spa-extract` cost 1 credit, charged after validation and before execution, usually not refunded on failure.
+Remote CDP costs 2 credits per minute and Cloud Browser costs 20, rounded up per instance from readiness until stop and resource release. Standard rotating proxies are included without extra traffic credits. All API keys share account limits: API tasks and temporary Remote CDP use one execution pool, while Cloud Browser has a separate pool. Connecting to Cloud Browser over CDP is billed once at the Cloud rate. Basic web fetch costs 1 credit per page, rendered extraction 5, viewport screenshots 5 per image, full-page screenshots 10, and standard automation templates 10 per task. Complex templates are quoted separately. Managed tasks reserve credits before execution and settle against delivery; a platform failure with no agreed result releases the reservation. Included internal CDP and retries are not charged again.
 
 Check status and safe error codes. Fix invalid input on 400 (including `COUNTRY_PROXY_CONFLICT`). Fix authentication on 401. Resolve plan or credits on 402. A concurrent session limit returns 429 `SESSIONS_PER_API_KEY_LIMIT_REACHED`. A failed request does not prove a session stopped. Never retry indefinitely, and never replace a failed AdsCrawl route with Browser Use Cloud or a local Chrome that the user did not ask to use.
 
