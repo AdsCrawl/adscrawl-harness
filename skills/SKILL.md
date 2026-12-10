@@ -5,7 +5,7 @@ description: Drive multi-step browser tasks with Browser Harness against an AdsC
 
 # AdsCrawl Harness workflows
 
-Use this skill when a coding agent must click, type, navigate across multiple pages, or follow a site-specific flow in an AdsCrawl-hosted browser. These instructions follow the 4 December 2026 AdsCrawl API contract and the Browser Harness remote-CDP connection model. Consult the linked official pages for fields and limits. The Harness handshake against AdsCrawl has not been live-tested; treat connection and tab-policy notes as unverified until confirmed.
+Use this skill when a coding agent must click, type, navigate across multiple pages, or follow a site-specific flow in an AdsCrawl-hosted browser. These instructions follow the AdsCrawl API contract and the Browser Harness remote-CDP connection model. Consult the linked official pages for fields and limits. A live check on 10 December 2026 verified connection and tab operations with Browser Harness 0.1.16, plus controlled-page interaction on Remote CDP. Cloud Browser's default control-location flow was rejected by policy and input validation remains incomplete. See the [scoped compatibility report](https://github.com/AdsCrawl/adscrawl-harness/blob/main/docs/compatibility-0.1.16.md).
 
 Do not use this skill for a single rendered-page read, JSON extract, or PNG capture. Use [`adscrawl-browser`](https://github.com/AdsCrawl/skills) or `POST /html`, `POST /screenshot`, or `POST /spa-extract` instead.
 
@@ -25,7 +25,7 @@ Upstream also documents `uv tool install browser-use`. Either CLI can accept `BU
 
 This skill directory must stay complete: `SKILL.md`, `references/`, and `scripts/`.
 
-The engine baseline is `browser-harness==0.1.16`, reviewed from upstream source on 7 December 2026. The domain-guide snapshot is separately pinned to `83bd7548823fd9fee65463014a79c35ff338ec3d`. Neither pin is a live AdsCrawl compatibility certification. Version 0.1.16 fixes CDP URL query handling; this integration still uses official discovery and `BU_CDP_WS`. See the [installation paths and cloud-agent scope](https://github.com/AdsCrawl/adscrawl-harness#install-the-skill).
+The engine baseline is `browser-harness==0.1.16`, live-tested within the scope above on 10 December 2026. The domain-guide snapshot is separately pinned to `83bd7548823fd9fee65463014a79c35ff338ec3d`; those guides were not live-tested. Version 0.1.16 fixes CDP URL query handling; this integration uses official discovery and `BU_CDP_WS`. See the [installation paths and cloud-agent scope](https://github.com/AdsCrawl/adscrawl-harness#install-the-skill).
 
 ## Choose the workflow
 
@@ -68,11 +68,11 @@ set +a
 BU_NAME=adscrawl1 BH_IPC_TIMEOUT=60 browser-harness
 ```
 
-3. Before navigating, call `list_tabs()` and `switch_tab(...)` to the session's existing page. Then `goto_url(...)`. Do not start with `new_tab()` or an implicit `current_tab()` that may run `Target.createTarget`. Playwright `browser.new_page()` has been blocked by AdsCrawl worker policy (observed 26 November 2026). Whether Harness `new_tab()` / raw `Target.createTarget` is also blocked is unverified.
+3. Before navigating, call `list_tabs()` and `switch_tab(...)` to the session's existing page, then `goto_url(...)`. Harness 0.1.16 `new_tab()` and close operations passed on both Remote CDP and Cloud Browser on 10 December 2026. Reuse the existing page by default to avoid unnecessary tabs. One first `switch_tab()` call exceeded its fixed five-second wait; `BH_IPC_TIMEOUT` does not extend that wait.
 
 4. Always `DELETE /cdp/sessions/{sessionId}` when the task ends, including failures. Closing the Harness daemon, dropping the WebSocket, or closing a live viewer does not stop billing and is not a confirmed cleanup.
 
-Do not assign AdsCrawl `cdpBaseUrl` (an `https://...` URL with `?token=`) to `BU_CDP_URL`. Earlier Harness releases joined this URL incorrectly; 0.1.16 fixes query handling. The AdsCrawl HTTPS route has not been live-tested with that change. Always run official discovery and set `BU_CDP_WS` to `webSocketDebuggerUrl`:
+For this workflow, run official discovery and set `BU_CDP_WS` to `webSocketDebuggerUrl`. Earlier Harness releases joined AdsCrawl's token-bearing HTTPS URL incorrectly; 0.1.16 fixes query handling, and `BU_CDP_URL` discovery passed a live retest after an initial timeout. Explicit discovery remains the documented default:
 
 `GET https://api.adscrawl.net/cdp/sessions/{sessionId}/json/version?token=DATA_TOKEN`
 
@@ -112,7 +112,7 @@ This repository does not vendor those markdown bodies. The human-facing list of 
 
 Remote sessions start clean unless you inject authorized cookies or use a Cloud Browser profile. At login, OTP, or CAPTCHA, pause automated input and return a Live link privately when a Cloud Browser is in use. Do not bypass login walls.
 
-File upload/download on AdsCrawl uses a CDP file lease. Compatibility with Harness local upload/download helpers is unverified; follow https://docs.adscrawl.net/guides/cloud-browser-cdp-files.
+For Cloud Browser, implement `upload_file` through the [AdsCrawl file lease API](https://docs.adscrawl.net/guides/cloud-browser-cdp-files): obtain `AdsCrawl.getFileLease` on a root connection, upload bytes to obtain a `fileId`, then bind it on a page session of that same connection using `backendNodeId` and the current `loaderId`. Fetch completed downloads through the official API. Keep the leased connection open during transfer. This path passed live upload/download content checks on 10 December 2026. The default Harness local-path helper is not this implementation; the repository does not yet ship a production file adapter. The successful test used a raw root connection, because calling the lease method through the default Harness `cdp()` helper was rejected. Do not generalize Cloud file API results to temporary Remote CDP file support.
 
 Do not assume Browser Use Cloud captcha solving applies to AdsCrawl sessions.
 

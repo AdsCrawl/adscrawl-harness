@@ -1,0 +1,66 @@
+{
+  "testedOn": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "versions": {
+    "browser-harness": "0.1.16",
+    "cdp-use": "1.4.5",
+    "websockets": "15.0.1",
+    "pillow": "13.0.0"
+  },
+  "python": "3.12.9",
+  "browser": "Chrome/156.0.8078.36",
+  "cdpProtocol": "1.3",
+  "remoteCdp": {
+    "websocketConnection": "passed",
+    "httpsDiscoveryWithToken": "passed_on_retest",
+    "syntheticPageInteraction": "passed",
+    "screenshot": "passed",
+    "newTabAndClose": "passed",
+    "crossCallState": "passed",
+    "publicPageFullAcceptance": "incomplete"
+  },
+  "cloudBrowser": {
+    "websocketConnection": "passed",
+    "httpsFormNavigation": "passed",
+    "screenshot": "passed",
+    "newTabAndClose": "passed",
+    "defaultControlLocation": "policy_rejected",
+    "inputInteraction": "not_completed"
+  },
+  "cloudFiles": {
+    "method": "AdsCrawl file lease with a raw root CDP connection",
+    "upload": {
+      "passed": true,
+      "bytes": 44,
+      "contentMatched": true
+    },
+    "download": {
+      "passed": true,
+      "bytes": 42,
+      "contentMatched": true
+    },
+    "leaseAfterDisconnect": {
+      "httpStatus": 410,
+      "invalidated": true
+    },
+    "productUploadHelperImplemented": false
+  },
+  "cleanup": {
+    "temporaryRemoteSessionsCreated": 3,
+    "temporaryCloudProfilesCreated": 3,
+    "remainingRemoteSessions": 0,
+    "runningCloudBrowsers": 0,
+    "temporaryProfilesDeleted": true,
+    "preexistingProfilesPreserved": true,
+    "trackedProcessesExited": 23,
+    "remainingTestListeners": 0,
+    "remainingTestSockets": 0,
+    "temporaryEnvironmentRemoved": true
+  },
+  "limitations": [
+    "Intermittent TLS and WebSocket timeouts",
+    "Cloud default control-location flow rejected by CDP policy; exact command not isolated",
+    "Default local-path upload helper is not the AdsCrawl file API",
+    "Authentication, long-running sessions, load and large files not tested"
+  ]
+}
